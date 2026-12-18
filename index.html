@@ -31,9 +31,7 @@ html {
 body {
     margin: 0;
     font-family: "Segoe UI", Arial, sans-serif;
-    background: linear-gradient(
-        135deg, #ff8a35, #f97316, #e65100
-    );
+    background: linear-gradient(135deg, #ff8a35, #f97316, #e65100);
     color: var(--text);
     font-size: 16px;
     line-height: 1.7;
@@ -49,12 +47,49 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
-/* 02. HEADER DESIGN */
+/* 02. TOP NAVIGATION BAR */
+
+.nav-container {
+    width: 100%;
+    background: #f4c76b;
+    border-bottom: 1px solid #b88624;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 4px;
+    width: 100%;
+    padding: 10px 3%;
+}
+
+nav a {
+    white-space: nowrap;
+    font-size: 16px;
+    font-weight: 750;
+    padding: 10px 12px;
+    border-radius: 7px;
+    color: #171717;
+    transition: 0.25s ease;
+}
+
+nav a:hover {
+    background: #1e293b;
+    color: white;
+}
+
+nav a.active {
+    background: #334155;
+    color: white;
+    box-shadow: inset 0 -4px #b88624;
+}
+
+/* 03. HEADER DESIGN */
 
 header {
-    background: linear-gradient(
-        110deg, #102040, #152A55, #1A346A
-    );
+    background: linear-gradient(110deg, #102040, #152A55, #1A346A);
     color: white;
     border-bottom: 3px solid #b88624;
     box-shadow: 0 4px 20px #00000025;
@@ -89,12 +124,18 @@ header {
     margin-top: 5px;
 }
 
-/* 03. AI BRAIN CIRCULAR FLOW */
+/* 04. AI BRAIN CIRCULAR FLOW */
 
 .ai-visual {
-    width: 500px;
+    width: 600px;
     max-width: 100%;
     flex-shrink: 0;
+}
+
+.ai-visual svg {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 .ai-visual svg text {
@@ -128,45 +169,6 @@ header {
     50% {
         opacity: 1;
     }
-}
-
-/* 04. NAVIGATION BAR */
-
-.nav-container {
-    width: 100%;
-    background: #f4c76b;
-    border-top: 1px solid #b88624;
-}
-
-nav {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 4px;
-    width: 100%;
-    padding: 10px 3%;
-}
-
-nav a {
-    white-space: nowrap;
-    font-size: 16px;
-    font-weight: 750;
-    padding: 10px 12px;
-    border-radius: 7px;
-    color: #171717;
-    transition: 0.25s ease;
-}
-
-nav a:hover {
-    background: #1e293b;
-    color: white;
-}
-
-nav a.active {
-    background: #334155;
-    color: white;
-    box-shadow: inset 0 -4px #b88624;
 }
 
 /* 05. MAIN CONTENT */
@@ -208,9 +210,7 @@ h3 {
 /* 06. ABOUT ME */
 
 .hero {
-    background: linear-gradient(
-        120deg, #dce6ef, #c4d3e2, #b1c4d7
-    );
+    background: linear-gradient(120deg, #dce6ef, #c4d3e2, #b1c4d7);
     border: 2px solid #849bb3;
     border-bottom: 5px solid #d4a437;
     border-radius: 18px;
@@ -384,15 +384,12 @@ h3 {
 
 .grid {
     display: grid;
-    grid-template-columns:
-        repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
     gap: 24px;
 }
 
 .card {
-    background: linear-gradient(
-        145deg, #d5e0eb, #b9cadb
-    );
+    background: linear-gradient(145deg, #d5e0eb, #b9cadb);
     border: 2px solid #8da3b9;
     border-top: 5px solid #b88624;
     border-radius: 14px;
@@ -402,9 +399,7 @@ h3 {
 }
 
 .card:hover {
-    background: linear-gradient(
-        145deg, #c6d7e8, #a7bed4
-    );
+    background: linear-gradient(145deg, #c6d7e8, #a7bed4);
     transform: translateY(-6px);
     box-shadow: 0 15px 30px #1e293b40;
 }
@@ -456,9 +451,7 @@ h3 {
     min-height: 220px;
     display: grid;
     place-items: center;
-    background: linear-gradient(
-        135deg, #b5c7d9, #94abc2
-    );
+    background: linear-gradient(135deg, #b5c7d9, #94abc2);
     border: 2px dashed #64748b;
     border-radius: 10px;
     text-align: center;
@@ -478,9 +471,7 @@ h3 {
 /* 11. CONTACT US */
 
 .contact-preview {
-    background: linear-gradient(
-        120deg, #c2d2e2, #aabfd4
-    );
+    background: linear-gradient(120deg, #c2d2e2, #aabfd4);
     border: 2px solid #849bb3;
     border-radius: 18px;
     padding: 30px;
@@ -571,9 +562,7 @@ h3 {
 }
 
 .instagram {
-    background: linear-gradient(
-        135deg, #833ab4, #fd1d1d, #fcb045
-    );
+    background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
 }
 
 .facebook {
@@ -638,6 +627,19 @@ footer p {
 
 /* 14. MOBILE RESPONSIVE DESIGN */
 
+@media(max-width: 1050px) {
+
+    .brand-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .ai-visual {
+        width: 600px;
+        max-width: 100%;
+    }
+}
+
 @media(max-width: 800px) {
 
     .brand-container {
@@ -648,7 +650,8 @@ footer p {
     }
 
     .ai-visual {
-        width: 300px;
+        width: 100%;
+        max-width: 600px;
     }
 
     nav {
@@ -659,6 +662,7 @@ footer p {
     nav a {
         font-size: 13px;
         padding: 8px 10px;
+        white-space: normal;
     }
 
     main {
@@ -717,6 +721,7 @@ footer p {
 }
 
 @media(prefers-reduced-motion: reduce) {
+
     html {
         scroll-behavior: auto;
     }
@@ -733,6 +738,50 @@ footer p {
 </head>
 
 <body>
+
+<!-- TOP RIGHT NAVIGATION BAR -->
+
+<div class="nav-container">
+
+    <nav aria-label="Main navigation">
+
+        <a class="active"
+           aria-current="page"
+           href="index.html">
+            Home
+        </a>
+
+        <a href="research.html">
+            Research Interests &amp; Publications
+        </a>
+
+        <a href="expertise.html">
+            Subject Expertise
+        </a>
+
+        <a href="projects.html">
+            Projects
+        </a>
+
+        <a href="experience.html">
+            Professional Experience
+        </a>
+
+        <a href="goals.html">
+            Future Goals
+        </a>
+
+        <a href="#gallery">
+            Gallery
+        </a>
+
+        <a href="#contact">
+            Contact Us
+        </a>
+
+    </nav>
+
+</div>
 
 <!-- HEADER -->
 
@@ -756,7 +805,7 @@ footer p {
 
         <div class="ai-visual">
 
-            <svg viewBox="-50 -45 460 310"
+            <svg viewBox="-120 -70 600 355"
                  xmlns="http://www.w3.org/2000/svg"
                  role="img"
                  aria-label="Conceptual computational intelligence and feedback cycle">
@@ -820,15 +869,15 @@ footer p {
                    stroke-width="1.5"
                    marker-end="url(#arrow)">
 
-                    <path d="M229.0 -2.2 L242.8 1.4"/>
-                    <path d="M303.1 28.2 L340.1 74.3"/>
-                    <path d="M347.9 102.3 L334.1 158.5"/>
-                    <path d="M307.5 186.5 L262.7 213.5"/>
-                    <path d="M190.5 227.5 L169.5 227.5"/>
-                    <path d="M97.3 213.5 L52.5 186.5"/>
-                    <path d="M25.9 158.5 L12.1 102.3"/>
-                    <path d="M19.9 74.3 L56.9 28.2"/>
-                    <path d="M117.2 1.4 L131.0 -2.2"/>
+                    <path d="M233 -31 L272 -23"/>
+                    <path d="M345 7 L395 66"/>
+                    <path d="M407 104 L394 171"/>
+                    <path d="M355 209 L305 236"/>
+                    <path d="M212 255 L153 255"/>
+                    <path d="M55 236 L5 209"/>
+                    <path d="M-34 171 L-47 104"/>
+                    <path d="M-35 66 L15 7"/>
+                    <path d="M108 -23 L127 -31"/>
 
                 </g>
 
@@ -892,97 +941,99 @@ footer p {
 
                 </g>
 
-                <!-- CIRCULAR FLOW LABELS -->
+                <!-- ENLARGED CIRCULAR FLOW LABELS -->
 
-                <g font-family="Segoe UI, Arial, sans-serif">
+                <g font-family="Segoe UI, Arial, sans-serif"
+                   text-anchor="middle"
+                   dominant-baseline="central">
 
-                    <rect x="131.0" y="-29.0"
-                          width="98" height="28" rx="8"
+                    <!-- THINK -->
+
+                    <rect x="130" y="-58"
+                          width="100" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="180.0" y="-11.0"
-                          fill="white" font-size="10"
-                          font-weight="700" text-anchor="middle">
+                    <text x="180" y="-42">
                         Think
                     </text>
 
-                    <rect x="242.8" y="0.2"
-                          width="98" height="28" rx="8"
+                    <!-- ANALYZE -->
+
+                    <rect x="275" y="-28"
+                          width="110" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="291.8" y="18.2"
-                          fill="white" font-size="10"
-                          font-weight="700" text-anchor="middle">
+                    <text x="330" y="-12">
                         Analyze
                     </text>
 
-                    <rect x="302.4" y="74.3"
-                          width="98" height="28" rx="8"
+                    <!-- UNDERSTAND -->
+
+                    <rect x="348" y="69"
+                          width="124" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="351.4" y="92.3"
-                          fill="white" font-size="10"
-                          font-weight="700" text-anchor="middle">
+                    <text x="410" y="85">
                         Understand
                     </text>
 
-                    <rect x="281.7" y="158.5"
-                          width="98" height="28" rx="8"
+                    <!-- APPLY INTELLIGENCE -->
+
+                    <rect x="315" y="174"
+                          width="150" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="330.7" y="176.5"
-                          fill="white" font-size="10"
-                          font-weight="700" text-anchor="middle">
+                    <text x="390" y="190">
                         Apply Intelligence
                     </text>
 
-                    <rect x="190.5" y="213.5"
-                          width="98" height="28" rx="8"
+                    <!-- INNOVATE -->
+
+                    <rect x="215" y="239"
+                          width="110" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="239.5" y="231.5"
-                          fill="white" font-size="10"
-                          font-weight="700" text-anchor="middle">
+                    <text x="270" y="255">
                         Innovate
                     </text>
 
-                    <rect x="71.5" y="213.5"
-                          width="98" height="28" rx="8"
+                    <!-- IMPLEMENT -->
+
+                    <rect x="30" y="239"
+                          width="120" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="120.5" y="231.5"
-                          fill="white" font-size="10"
-                          font-weight="700" text-anchor="middle">
+                    <text x="90" y="255">
                         Implement
                     </text>
 
-                    <rect x="-19.7" y="158.5"
-                          width="98" height="28" rx="8"
+                    <!-- EVALUATE RESULT -->
+
+                    <rect x="-105" y="174"
+                          width="150" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="29.3" y="176.5"
-                          fill="white" font-size="10"
-                          font-weight="700" text-anchor="middle">
+                    <text x="-30" y="190">
                         Evaluate Result
                     </text>
 
-                    <rect x="-40.4" y="74.3"
-                          width="98" height="28" rx="8"
+                    <!-- FEEDBACK -->
+
+                    <rect x="-105" y="69"
+                          width="110" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="8.6" y="92.3"
-                          fill="white" font-size="10"
-                          font-weight="700" text-anchor="middle">
+                    <text x="-50" y="85">
                         Feedback
                     </text>
 
-                    <rect x="19.2" y="0.2"
-                          width="98" height="28" rx="8"
+                    <!-- REFINE AND VALIDATE -->
+
+                    <rect x="-45" y="-28"
+                          width="150" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="68.2" y="18.2"
-                          fill="white" font-size="10"
-                          font-weight="700" text-anchor="middle">
+                    <text x="30" y="-12">
                         Refine &amp; Validate
                     </text>
 
@@ -1000,50 +1051,6 @@ footer p {
             </svg>
 
         </div>
-
-    </div>
-
-    <!-- NAVIGATION BAR -->
-
-    <div class="nav-container">
-
-        <nav aria-label="Main navigation">
-
-            <a class="active"
-               aria-current="page"
-               href="index.html">
-                Home
-            </a>
-
-            <a href="research.html">
-                Research Interests &amp; Publications
-            </a>
-
-            <a href="expertise.html">
-                Subject Expertise
-            </a>
-
-            <a href="projects.html">
-                Projects
-            </a>
-
-            <a href="experience.html">
-                Professional Experience
-            </a>
-
-            <a href="goals.html">
-                Future Goals
-            </a>
-
-            <a href="#gallery">
-                Gallery
-            </a>
-
-            <a href="#contact">
-                Contact Us
-            </a>
-
-        </nav>
 
     </div>
 
