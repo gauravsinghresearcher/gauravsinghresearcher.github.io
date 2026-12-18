@@ -3,19 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Home | Gaurav Research Lab</title>
 
 <style>
 
-/* ========== GLOBAL DESIGN ========== */
+/* GLOBAL DESIGN */
 
 :root {
     --primary: #171717;
-    --secondary: #2879b8;
+    --secondary: #b94c7c;
     --text: #171717;
-    --border: #c3ddeb;
-    --white: #ffffff;
+    --border: #e4b2c8;
 }
 
 * {
@@ -29,33 +27,30 @@ html {
 body {
     margin: 0;
     font-family: "Segoe UI", Arial, sans-serif;
-    background: #eaf6ff;
-    color: var(--text);
+    background: #f8d5e6;
+    color: #171717;
     font-size: 17px;
     line-height: 1.7;
 }
 
 a {
-    color: var(--primary);
+    color: #171717;
     text-decoration: none;
 }
 
 a:focus-visible {
-    outline: 3px solid #2879b8;
+    outline: 3px solid #b94c7c;
     outline-offset: 4px;
 }
 
-/* ========== HEADER ========== */
+/* HEADER */
 
 header {
     background: linear-gradient(
-        110deg,
-        #c8e5fa,
-        #d9efff,
-        #eaf6ff
+        110deg, #df8db7, #edb0ce, #f5c6dd
     );
-    border-bottom: 3px solid #68a9d6;
-    box-shadow: 0 4px 20px #174b7012;
+    border-bottom: 3px solid #bd5688;
+    box-shadow: 0 4px 20px #74334f20;
 }
 
 .brand-container {
@@ -63,26 +58,26 @@ header {
 }
 
 .brand {
-    font-size: clamp(28px, 4vw, 42px);
+    font-size: clamp(30px, 4vw, 45px);
     font-weight: 850;
     letter-spacing: -0.8px;
-    color: #171717;
 }
 
 .brand-subtitle {
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 650;
-    color: #171717;
     letter-spacing: 2px;
 }
 
-/* ========== SINGLE LINE NAVIGATION ========== */
+/* NAVIGATION BAR */
 
 .nav-container {
     width: 100%;
     overflow-x: auto;
-    background: #dcefff;
-    border-top: 1px solid var(--border);
+    background: linear-gradient(
+        90deg, #df8db7, #efb5d1, #df8db7
+    );
+    border-top: 1px solid #cc79a0;
 }
 
 nav {
@@ -90,34 +85,32 @@ nav {
     flex-wrap: nowrap;
     align-items: center;
     justify-content: flex-end;
-    gap: 4px;
+    gap: 5px;
     width: max-content;
     min-width: 100%;
-    padding: 10px 2%;
+    padding: 12px 2%;
 }
 
 nav a {
     white-space: nowrap;
     flex-shrink: 0;
-    font-size: 14px;
+    font-size: 17px;
     font-weight: 750;
-    padding: 10px 11px;
-    color: #171717;
-    border-radius: 7px;
+    padding: 12px 13px;
+    border-radius: 8px;
     transition: 0.25s ease;
 }
 
 nav a:hover {
-    background: #b9ddf5;
-    color: #171717;
+    background: #fce2ef;
 }
 
 nav a.active {
-    background: #b5d9f3;
-    box-shadow: inset 0 -3px #2879b8;
+    background: #f9d5e7;
+    box-shadow: inset 0 -4px #b94c7c;
 }
 
-/* ========== MAIN CONTENT ========== */
+/* MAIN CONTENT */
 
 main {
     max-width: 1400px;
@@ -131,43 +124,37 @@ section {
 
 h1 {
     font-size: clamp(38px, 5vw, 65px);
-    color: #171717;
     font-weight: 850;
     line-height: 1.15;
     margin: 15px 0;
 }
 
 h2 {
-    font-size: 30px;
+    font-size: 32px;
     font-weight: 800;
-    color: #171717;
-    border-left: 5px solid #4798ce;
+    border-left: 5px solid #bd5688;
     padding-left: 15px;
     margin-bottom: 25px;
 }
 
 h3 {
-    font-size: 21px;
+    font-size: 22px;
     font-weight: 750;
-    color: #171717;
     line-height: 1.4;
 }
 
-/* ========== PROFILE SECTION ========== */
+/* ABOUT ME SECTION */
 
 .hero {
     background: linear-gradient(
-        120deg,
-        #ffffff,
-        #e3f2ff,
-        #d4ebfc,
-        #c8e5fa
+        120deg, #fff0f6, #f9dce9,
+        #f4c5dc, #edb0ce
     );
     border: 1px solid var(--border);
-    border-bottom: 5px solid #4798ce;
+    border-bottom: 5px solid #bd5688;
     border-radius: 22px;
     padding: 45px;
-    box-shadow: 0 10px 35px #174b7012;
+    box-shadow: 0 10px 35px #74334f15;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -181,25 +168,21 @@ h3 {
 
 .tag {
     display: inline-block;
-    background: #ffffffb5;
-    color: #171717;
-    border: 1px solid #b9d9ee;
-    border-radius: 30px;
-    padding: 7px 15px;
-    font-size: 12px;
+    background: #e9a3c5;
+    border: 1px solid #d48aad;
+    border-radius: 8px;
+    padding: 8px 20px;
+    font-size: 24px;
     font-weight: 800;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
+    letter-spacing: 1px;
 }
 
 .designation {
     font-size: 21px;
     font-weight: 700;
-    color: #171717;
 }
 
 .introduction {
-    color: #171717;
     font-size: 17px;
     max-width: 850px;
 }
@@ -210,46 +193,39 @@ h3 {
     object-fit: cover;
     border-radius: 18px;
     border: 5px solid white;
-    box-shadow: 0 10px 30px #174b7025;
+    box-shadow: 0 10px 30px #74334f25;
 }
 
-/* ========== BUTTONS ========== */
+/* BUTTONS */
 
 .button {
     display: inline-block;
     background: linear-gradient(
-        120deg,
-        #a8d3f0,
-        #c4e3fa
+        120deg, #df8db7, #edb0ce
     );
-    color: #171717;
-    border: 1px solid #80b6db;
+    border: 1px solid #c8759d;
     padding: 12px 22px;
     border-radius: 9px;
-    font-size: 15px;
+    font-size: 16px;
     font-weight: 700;
     margin: 8px 8px 0 0;
     transition: 0.25s ease;
 }
 
 .button:hover {
-    background: #91c5e8;
-    color: #171717;
+    background: #d77ba8;
     transform: translateY(-3px);
 }
 
 .button-light {
-    background: white;
-    color: #171717;
-    border: 1px solid #80b6db;
+    background: #fce6f0;
 }
 
 .button-light:hover {
-    background: #dcefff;
-    color: #171717;
+    background: #f2bdd6;
 }
 
-/* ========== RESEARCH TOPICS ========== */
+/* RESEARCH TOPICS */
 
 .research-tags {
     display: flex;
@@ -259,16 +235,15 @@ h3 {
 }
 
 .research-tag {
-    background: #ffffffc5;
-    color: #171717;
+    background: #fff2f8;
     padding: 7px 14px;
-    border: 1px solid #b9d9ee;
+    border: 1px solid #dba1bc;
     border-radius: 20px;
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 650;
 }
 
-/* ========== CONTENT CARDS ========== */
+/* PORTFOLIO CARDS */
 
 .grid {
     display: grid;
@@ -278,29 +253,26 @@ h3 {
 }
 
 .card {
-    background: #ffffff;
+    background: #fff0f6;
     border: 1px solid var(--border);
-    border-top: 4px solid #68a9d6;
+    border-top: 5px solid #bd5688;
     border-radius: 15px;
     padding: 25px;
-    box-shadow: 0 5px 20px #174b7008;
+    box-shadow: 0 5px 20px #74334f10;
     transition: 0.25s ease;
 }
 
 .card:hover {
     transform: translateY(-5px);
-    border-color: #68a9d6;
-    box-shadow: 0 12px 30px #174b7015;
+    box-shadow: 0 12px 30px #74334f25;
 }
 
 .card h3 {
     margin: 5px 0 12px;
-    color: #171717;
 }
 
 .card p {
     font-size: 15px;
-    color: #171717;
     margin-bottom: 5px;
 }
 
@@ -310,16 +282,67 @@ h3 {
 }
 
 .card-number {
-    font-size: 13px;
-    color: #171717;
+    font-size: 16px;
     font-weight: 800;
     letter-spacing: 2px;
 }
 
-/* ========== GALLERY ========== */
+/* DIFFERENT CARD COLORS */
+
+#explore .card:nth-child(1) {
+    background: linear-gradient(
+        135deg, #fce1ee, #efb6d1
+    );
+    border-color: #cc78a1;
+}
+
+#explore .card:nth-child(2) {
+    background: linear-gradient(
+        135deg, #f2e9fc, #e1cef5
+    );
+    border-color: #aa88cf;
+}
+
+#explore .card:nth-child(3) {
+    background: linear-gradient(
+        135deg, #e5f6e9, #c6e8d0
+    );
+    border-color: #78b78d;
+}
+
+#explore .card:nth-child(4) {
+    background: linear-gradient(
+        135deg, #fff0e3, #fbd4b9
+    );
+    border-color: #dba079;
+}
+
+#explore .card:nth-child(5) {
+    background: linear-gradient(
+        135deg, #fff7dc, #f4e2a9
+    );
+    border-color: #c5a550;
+}
+
+#explore .card:nth-child(6) {
+    background: linear-gradient(
+        135deg, #f2e8f7, #dfc5eb
+    );
+    border-color: #b18bc5;
+}
+
+#explore .card:nth-child(7) {
+    background: linear-gradient(
+        135deg, #f8d4e3, #e9a1bd
+    );
+    border-color: #c57498;
+}
+
+/* GALLERY */
 
 .gallery-card {
     padding: 15px;
+    background: #fff0f6;
 }
 
 .photo {
@@ -335,14 +358,10 @@ h3 {
     display: grid;
     place-items: center;
     background: linear-gradient(
-        135deg,
-        #d4ebfc,
-        #e3f2ff,
-        #f2f9ff
+        135deg, #f3c4da, #f9dce9, #fff0f6
     );
-    border: 1px dashed #80b6db;
+    border: 1px dashed #c8759d;
     border-radius: 10px;
-    color: #171717;
     text-align: center;
     padding: 20px;
     font-size: 14px;
@@ -356,19 +375,17 @@ h3 {
     margin: 5px 8px 10px;
 }
 
-/* ========== CONTACT PREVIEW ========== */
+/* CONTACT US */
 
 .contact-preview {
     background: linear-gradient(
-        120deg,
-        #d4ebfc,
-        #e3f2ff,
-        #f2f9ff
+        120deg, #e5a0c2, #efb7d2, #f6cde1
     );
-    border: 1px solid var(--border);
+    border: 1px solid #ce80a5;
     border-radius: 18px;
-    padding: 35px;
+    padding: 40px;
     text-align: center;
+    box-shadow: 0 8px 25px #74334f15;
 }
 
 .contact-preview h2 {
@@ -379,53 +396,49 @@ h3 {
 }
 
 .contact-preview p {
-    color: #171717;
     max-width: 750px;
     margin: 10px auto 20px;
 }
 
-/* ========== FOOTER ========== */
+/* FOOTER */
 
 footer {
     background: linear-gradient(
-        120deg,
-        #c8e5fa,
-        #d9efff,
-        #eaf6ff
+        120deg, #d784ad, #e5a0c2, #edb3cf
     );
-    border-top: 2px solid #80b6db;
-    color: #171717;
-    padding: 30px 20px;
+    border-top: 3px solid #bd5688;
+    padding: 35px 20px;
     text-align: center;
 }
 
 .footer-brand {
-    font-size: 23px;
+    font-size: 25px;
     font-weight: 800;
-    color: #171717;
 }
 
 footer p {
-    font-size: 14px;
+    font-size: 15px;
     margin: 6px 0;
-    color: #171717;
 }
 
 .footer-links {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 15px;
-    margin: 15px 0;
+    gap: 18px;
+    margin: 18px 0;
 }
 
 .footer-links a {
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 700;
-    color: #171717;
 }
 
-/* ========== RESPONSIVE DESIGN ========== */
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
 
 @media(max-width: 800px) {
 
@@ -457,8 +470,8 @@ footer p {
     }
 
     nav a {
-        font-size: 13px;
-        padding: 9px 10px;
+        font-size: 15px;
+        padding: 10px 12px;
     }
 
     h2 {
@@ -475,7 +488,7 @@ footer p {
 
 <body>
 
-<!-- ========== HEADER ========== -->
+<!-- HEADER -->
 
 <header>
 
@@ -499,10 +512,6 @@ footer p {
                aria-current="page"
                href="index.html">
                 Home
-            </a>
-
-            <a href="about.html">
-                About Me
             </a>
 
             <a href="research.html">
@@ -541,14 +550,14 @@ footer p {
 
 <main>
 
-<!-- ========== PROFILE SECTION ========== -->
+<!-- ABOUT ME SECTION -->
 
-<section class="hero">
+<section class="hero" id="about-me">
 
     <div class="hero-content">
 
         <div class="tag">
-            Personal Academic &amp; Research Portfolio
+            About Me
         </div>
 
         <h1>Gaurav Kumar</h1>
@@ -568,6 +577,8 @@ footer p {
             systems and developing computational solutions
             to real-world problems.
         </p>
+
+        <!-- ADD MORE ABOUT ME TEXT HERE -->
 
         <div class="research-tags">
 
@@ -617,10 +628,6 @@ footer p {
             Explore My Research
         </a>
 
-        <a class="button button-light" href="about.html">
-            About Me
-        </a>
-
         <a class="button button-light" href="contact.html">
             Get in Touch
         </a>
@@ -634,7 +641,7 @@ footer p {
 
 </section>
 
-<!-- ========== EXPLORE MY WORK ========== -->
+<!-- EXPLORE MY PORTFOLIO -->
 
 <section id="explore">
 
@@ -644,26 +651,9 @@ footer p {
 
         <article class="card">
 
-            <a class="card-link" href="about.html">
-
-                <div class="card-number">01</div>
-
-                <h3>About Me</h3>
-
-                <p>
-                    Academic background, education,
-                    personal biography and curriculum vitae.
-                </p>
-
-            </a>
-
-        </article>
-
-        <article class="card">
-
             <a class="card-link" href="research.html">
 
-                <div class="card-number">02</div>
+                <div class="card-number">01</div>
 
                 <h3>
                     Research Interests &amp; Publications
@@ -683,7 +673,7 @@ footer p {
 
             <a class="card-link" href="expertise.html">
 
-                <div class="card-number">03</div>
+                <div class="card-number">02</div>
 
                 <h3>Subject Expertise</h3>
 
@@ -701,7 +691,7 @@ footer p {
 
             <a class="card-link" href="projects.html">
 
-                <div class="card-number">04</div>
+                <div class="card-number">03</div>
 
                 <h3>Projects</h3>
 
@@ -718,7 +708,7 @@ footer p {
 
             <a class="card-link" href="experience.html">
 
-                <div class="card-number">05</div>
+                <div class="card-number">04</div>
 
                 <h3>Professional Experience</h3>
 
@@ -735,7 +725,7 @@ footer p {
 
             <a class="card-link" href="goals.html">
 
-                <div class="card-number">06</div>
+                <div class="card-number">05</div>
 
                 <h3>Future Goals</h3>
 
@@ -753,7 +743,7 @@ footer p {
 
             <a class="card-link" href="#gallery">
 
-                <div class="card-number">07</div>
+                <div class="card-number">06</div>
 
                 <h3>Gallery</h3>
 
@@ -770,7 +760,7 @@ footer p {
 
             <a class="card-link" href="contact.html">
 
-                <div class="card-number">08</div>
+                <div class="card-number">07</div>
 
                 <h3>Contact Us</h3>
 
@@ -787,7 +777,7 @@ footer p {
 
 </section>
 
-<!-- ========== GALLERY SECTION ========== -->
+<!-- GALLERY SECTION -->
 
 <section id="gallery">
 
@@ -884,7 +874,7 @@ footer p {
 
 </section>
 
-<!-- ========== CONTACT PREVIEW ========== -->
+<!-- CONTACT US SECTION -->
 
 <section class="contact-preview">
 
@@ -904,7 +894,7 @@ footer p {
 
 </main>
 
-<!-- ========== FOOTER ========== -->
+<!-- FOOTER -->
 
 <footer>
 
@@ -924,10 +914,6 @@ footer p {
 
         <a href="index.html">
             Home
-        </a>
-
-        <a href="about.html">
-            About Me
         </a>
 
         <a href="research.html">
