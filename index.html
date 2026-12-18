@@ -3,11 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Home | The Computational Mind</title>
 
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
 <style>
 
@@ -34,7 +32,7 @@ body {
     margin: 0;
     font-family: "Segoe UI", Arial, sans-serif;
     background: linear-gradient(
-        135deg, #b8c8d9, #cbd5e1, #a5b8cc
+        135deg, #ff8a35, #f97316, #e65100
     );
     color: var(--text);
     font-size: 16px;
@@ -91,7 +89,7 @@ header {
     margin-top: 5px;
 }
 
-/* 03. ANIMATED AI BRAIN */
+/* 03. AI BRAIN CIRCULAR FLOW */
 
 .ai-visual {
     width: 370px;
@@ -114,11 +112,6 @@ header {
     animation: nodePulse 2.5s ease-in-out infinite;
 }
 
-.signal-flow {
-    stroke-dasharray: 5 5;
-    animation: signalFlow 2s linear infinite;
-}
-
 @keyframes rotateOrbit {
     from {
         transform: rotate(0deg);
@@ -134,12 +127,6 @@ header {
     }
     50% {
         opacity: 1;
-    }
-}
-
-@keyframes signalFlow {
-    to {
-        stroke-dashoffset: -20;
     }
 }
 
@@ -272,6 +259,20 @@ h3 {
     color: #334155;
 }
 
+.profile-name {
+    font-size: 22px;
+    font-weight: 800;
+    margin: 12px 0 4px;
+    color: #1e293b;
+}
+
+.profile-role {
+    font-size: 14px;
+    font-weight: 650;
+    color: #334155;
+    line-height: 1.6;
+}
+
 .tag {
     display: inline-block;
     background: #334155;
@@ -347,7 +348,6 @@ h3 {
     background: #f4c76b;
     color: #1e293b;
     border: 2px solid #b88624;
-    margin: 15px 0 0;
 }
 
 .cv-button:hover {
@@ -717,7 +717,6 @@ footer p {
 }
 
 @media(prefers-reduced-motion: reduce) {
-
     html {
         scroll-behavior: auto;
     }
@@ -753,14 +752,14 @@ footer p {
 
         </div>
 
-        <!-- RIGHT SIDE ANIMATED AI BRAIN -->
+        <!-- AI BRAIN GRAPHIC -->
 
         <div class="ai-visual">
 
-            <svg viewBox="0 0 360 225"
+            <svg viewBox="-50 -45 460 310"
                  xmlns="http://www.w3.org/2000/svg"
                  role="img"
-                 aria-label="Conceptual AI inference workflow">
+                 aria-label="Conceptual computational intelligence and feedback cycle">
 
                 <defs>
 
@@ -780,7 +779,7 @@ footer p {
 
                         <stop offset="0%"
                               stop-color="#4285f4"
-                              stop-opacity="0.4"/>
+                              stop-opacity="0.3"/>
 
                         <stop offset="100%"
                               stop-color="#4285f4"
@@ -814,27 +813,26 @@ footer p {
 
                 </g>
 
-                <!-- CIRCULAR AI WORKFLOW -->
+                <!-- CONNECTED CIRCULAR FLOW ARROWS -->
 
-                <g class="signal-flow"
-                   fill="none"
+                <g fill="none"
                    stroke="#f4c76b"
                    stroke-width="1.5"
                    marker-end="url(#arrow)">
 
-                    <path d="M215 24 Q265 30 282 55"/>
-
-                    <path d="M310 78 L310 145"/>
-
-                    <path d="M282 169 Q250 198 215 202"/>
-
-                    <path d="M145 202 Q100 198 78 169"/>
-
-                    <path d="M50 145 L50 78"/>
+                    <path d="M229.0 -2.2 L242.8 1.4"/>
+                    <path d="M303.1 28.2 L340.1 74.3"/>
+                    <path d="M347.9 102.3 L334.1 158.5"/>
+                    <path d="M307.5 186.5 L262.7 213.5"/>
+                    <path d="M190.5 227.5 L169.5 227.5"/>
+                    <path d="M97.3 213.5 L52.5 186.5"/>
+                    <path d="M25.9 158.5 L12.1 102.3"/>
+                    <path d="M19.9 74.3 L56.9 28.2"/>
+                    <path d="M117.2 1.4 L131.0 -2.2"/>
 
                 </g>
 
-                <!-- LEFT HEMISPHERE -->
+                <!-- AI BRAIN LEFT HEMISPHERE -->
 
                 <path
                     d="M177 63
@@ -846,7 +844,7 @@ footer p {
                     stroke="#83c9ff"
                     stroke-width="2.5"/>
 
-                <!-- RIGHT HEMISPHERE -->
+                <!-- AI BRAIN RIGHT HEMISPHERE -->
 
                 <path
                     d="M183 63
@@ -858,27 +856,23 @@ footer p {
                     stroke="#83c9ff"
                     stroke-width="2.5"/>
 
-                <!-- NEURAL CONNECTIONS -->
+                <!-- NEURAL NETWORK CONNECTIONS -->
 
                 <g stroke="#83c9ff"
                    stroke-width="1.7"
                    fill="none">
 
                     <path d="M137 79 L155 96 L143 124 L158 147"/>
-
                     <path d="M128 119 L155 96 L177 110"/>
-
                     <path d="M155 96 L158 65"/>
 
                     <path d="M223 79 L205 96 L217 124 L202 147"/>
-
                     <path d="M232 119 L205 96 L183 110"/>
-
                     <path d="M205 96 L202 65"/>
 
                 </g>
 
-                <!-- ANIMATED NEURAL NODES -->
+                <!-- NEURAL NETWORK NODES -->
 
                 <g class="brain-node" fill="#f4c76b">
 
@@ -898,50 +892,109 @@ footer p {
 
                 </g>
 
-                <!-- AI PROCESSING LABELS -->
+                <!-- CIRCULAR FLOW LABELS -->
 
-                <g fill="#ffffff"
-                   font-family="Segoe UI, Arial, sans-serif"
-                   font-weight="700"
-                   font-size="11"
-                   text-anchor="middle">
+                <g font-family="Segoe UI, Arial, sans-serif">
 
-                    <text x="180" y="18">
-                        1. INPUT
+                    <rect x="131.0" y="-29.0"
+                          width="98" height="28" rx="8"
+                          fill="#334155" stroke="#f4c76b"/>
+
+                    <text x="180.0" y="-11.0"
+                          fill="white" font-size="10"
+                          font-weight="700" text-anchor="middle">
+                        Think
                     </text>
 
-                    <text x="310" y="70">
-                        2. ENCODE
+                    <rect x="242.8" y="0.2"
+                          width="98" height="28" rx="8"
+                          fill="#334155" stroke="#f4c76b"/>
+
+                    <text x="291.8" y="18.2"
+                          fill="white" font-size="10"
+                          font-weight="700" text-anchor="middle">
+                        Analyze
                     </text>
 
-                    <text x="310" y="163">
-                        3. PATTERNS
+                    <rect x="302.4" y="74.3"
+                          width="98" height="28" rx="8"
+                          fill="#334155" stroke="#f4c76b"/>
+
+                    <text x="351.4" y="92.3"
+                          fill="white" font-size="10"
+                          font-weight="700" text-anchor="middle">
+                        Understand
                     </text>
 
-                    <text x="180" y="215">
-                        4. INFERENCE
+                    <rect x="281.7" y="158.5"
+                          width="98" height="28" rx="8"
+                          fill="#334155" stroke="#f4c76b"/>
+
+                    <text x="330.7" y="176.5"
+                          fill="white" font-size="10"
+                          font-weight="700" text-anchor="middle">
+                        Apply Intelligence
                     </text>
 
-                    <text x="50" y="163">
-                        5. PREDICT
+                    <rect x="190.5" y="213.5"
+                          width="98" height="28" rx="8"
+                          fill="#334155" stroke="#f4c76b"/>
+
+                    <text x="239.5" y="231.5"
+                          fill="white" font-size="10"
+                          font-weight="700" text-anchor="middle">
+                        Innovate
                     </text>
 
-                    <text x="50" y="70">
-                        6. OUTPUT
+                    <rect x="71.5" y="213.5"
+                          width="98" height="28" rx="8"
+                          fill="#334155" stroke="#f4c76b"/>
+
+                    <text x="120.5" y="231.5"
+                          fill="white" font-size="10"
+                          font-weight="700" text-anchor="middle">
+                        Implement
+                    </text>
+
+                    <rect x="-19.7" y="158.5"
+                          width="98" height="28" rx="8"
+                          fill="#334155" stroke="#f4c76b"/>
+
+                    <text x="29.3" y="176.5"
+                          fill="white" font-size="10"
+                          font-weight="700" text-anchor="middle">
+                        Evaluate Result
+                    </text>
+
+                    <rect x="-40.4" y="74.3"
+                          width="98" height="28" rx="8"
+                          fill="#334155" stroke="#f4c76b"/>
+
+                    <text x="8.6" y="92.3"
+                          fill="white" font-size="10"
+                          font-weight="700" text-anchor="middle">
+                        Feedback
+                    </text>
+
+                    <rect x="19.2" y="0.2"
+                          width="98" height="28" rx="8"
+                          fill="#334155" stroke="#f4c76b"/>
+
+                    <text x="68.2" y="18.2"
+                          fill="white" font-size="10"
+                          font-weight="700" text-anchor="middle">
+                        Refine &amp; Validate
                     </text>
 
                 </g>
 
-                <text x="180"
-                      y="181"
+                <text x="180" y="181"
                       fill="#f4c76b"
                       font-size="10"
                       font-weight="700"
                       text-anchor="middle"
                       letter-spacing="2">
-
-                    AI INFERENCE
-
+                    AI INTELLIGENCE
                 </text>
 
             </svg>
@@ -1002,18 +1055,20 @@ footer p {
 
 <section class="hero" id="about-me">
 
-    <!-- PROFILE PHOTO AND CV -->
+    <!-- PROFILE PHOTO -->
 
     <div class="profile-container">
 
         <img class="portrait"
              src="profile.jpg"
-             alt="My Profile Pic"
+             alt="Gaurav Kumar"
              onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
 
         <div class="profile-placeholder">
             My Profile Pic
         </div>
+
+        <!-- CV DOWNLOAD -->
 
         <a class="button cv-button"
            href="CV.pdf"
@@ -1029,7 +1084,7 @@ footer p {
 
     </div>
 
-    <!-- SHORT PROFESSIONAL SUMMARY -->
+    <!-- ABOUT ME CONTENT -->
 
     <div class="hero-content">
 
@@ -1037,100 +1092,39 @@ footer p {
             About Me
         </div>
 
-        <h1>Gaurav Kumar</h1>
+        <h1>Hi, I am Gaurav Kumar.</h1>
 
-        <p class="designation">
-
-            Research Associate at IIT Delhi
-
-            <br>
-
-            M.Tech in Space Science and Engineering,
-            IIT Kanpur
-
+        <p class="introduction">
+            I currently work as a Research Associate at IIT Delhi.
+            I completed my schooling at Jawahar Navodaya Vidyalaya,
+            Muzaffarpur, my B.Tech in Computer Science and Engineering
+            at LNCTE, Bhopal, affiliated with Rajiv Gandhi Proudyogiki
+            Vishwavidyalaya (RGPV), Bhopal, and my M.Tech in Space
+            Science and Engineering at IIT Kanpur.
         </p>
 
         <p class="introduction">
-
-            My academic background combines Computer Science
-            and Engineering with Space Science and Engineering.
-            My research interests include Artificial Intelligence,
-            Machine Learning, Statistical Modeling and
-            Scientific Computing.
-
+            <strong>My Subject Expertise:</strong>
+            Computer Science, Artificial Intelligence,
+            Machine Learning, Mathematics, Statistics
+            and Scientific Computing.
         </p>
 
         <p class="introduction">
-
-            I focus on understanding complex systems,
-            identifying patterns in data and developing
-            computational solutions, with a long-term
-            interest in human-centered AI and behavioral
-            analysis.
-
+            <strong>My Research Interests:</strong>
+            I am interested in artificial intelligence,
+            machine learning, statistical modeling and
+            scientific computing, with a focus on understanding
+            complex systems and developing computational
+            solutions to real-world problems.
         </p>
 
-        <div class="research-philosophy">
-
-            <strong>
-
-                I believe AI should not merely automate
-                human work, but understand human challenges
-                and improve human life.
-
-            </strong>
-
-        </div>
-
-        <!-- RESEARCH INTERESTS -->
-
-        <div class="research-tags">
-
-            <span class="research-tag">
-                Artificial Intelligence
-            </span>
-
-            <span class="research-tag">
-                Machine Learning
-            </span>
-
-            <span class="research-tag">
-                Deep Learning
-            </span>
-
-            <span class="research-tag">
-                Data Science
-            </span>
-
-            <span class="research-tag">
-                NLP
-            </span>
-
-            <span class="research-tag">
-                Large Language Models
-            </span>
-
-            <span class="research-tag">
-                Bayesian Inference
-            </span>
-
-            <span class="research-tag">
-                Agent-Based Modeling
-            </span>
-
-            <span class="research-tag">
-                Scientific Computing
-            </span>
-
-            <span class="research-tag">
-                Space Science
-            </span>
-
-            <span class="research-tag">
-                Algorithms
-            </span>
-
-        </div>
+        <p class="introduction">
+            <strong>My Vision:</strong>
+            I aspire to become a dedicated researcher and scientist,
+            contributing to scientific discoveries and developing
+            useful technologies that improve human life.
+        </p>
 
         <a class="button" href="research.html">
 
@@ -1192,8 +1186,8 @@ footer p {
 
                 <p>
                     Computer Science, Artificial Intelligence,
-                    Mathematics, Statistics, Algorithms
-                    and computational techniques.
+                    Machine Learning, Mathematics, Statistics
+                    and Scientific Computing.
                 </p>
 
             </a>
@@ -1478,6 +1472,8 @@ footer p {
 
         <div class="social-links">
 
+            <!-- LINKEDIN -->
+
             <a class="social-link linkedin"
                href="https://www.linkedin.com/"
                target="_blank"
@@ -1488,6 +1484,8 @@ footer p {
                 LinkedIn
 
             </a>
+
+            <!-- INSTAGRAM -->
 
             <a class="social-link instagram"
                href="https://www.instagram.com/"
@@ -1500,6 +1498,8 @@ footer p {
 
             </a>
 
+            <!-- FACEBOOK -->
+
             <a class="social-link facebook"
                href="https://www.facebook.com/"
                target="_blank"
@@ -1510,6 +1510,8 @@ footer p {
                 Facebook
 
             </a>
+
+            <!-- GOOGLE SCHOLAR -->
 
             <a class="social-link scholar"
                href="https://scholar.google.com/"
@@ -1522,6 +1524,8 @@ footer p {
 
             </a>
 
+            <!-- GITHUB -->
+
             <a class="social-link github"
                href="https://github.com/"
                target="_blank"
@@ -1533,6 +1537,8 @@ footer p {
 
             </a>
 
+            <!-- YOUTUBE -->
+
             <a class="social-link youtube"
                href="https://www.youtube.com/"
                target="_blank"
@@ -1543,6 +1549,8 @@ footer p {
                 YouTube
 
             </a>
+
+            <!-- RESEARCHGATE -->
 
             <a class="social-link researchgate"
                href="https://www.researchgate.net/"
