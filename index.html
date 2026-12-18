@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Home | The Computational Mind</title>
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
 <style>
 
-/* 01. GLOBAL DESIGN */
+/* =========================================
+   01. GLOBAL DESIGN
+========================================= */
 
 :root {
     --primary: #1e293b;
@@ -26,12 +30,15 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 90px;
 }
 
 body {
     margin: 0;
     font-family: "Segoe UI", Arial, sans-serif;
-    background: linear-gradient(135deg, #ff8a35, #f97316, #e65100);
+    background: linear-gradient(
+        135deg, #ff8a35, #f97316, #e65100
+    );
     color: var(--text);
     font-size: 16px;
     line-height: 1.7;
@@ -47,25 +54,40 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
-/* 02. TOP NAVIGATION BAR */
+
+/* =========================================
+   02. STICKY NAVIGATION BAR
+========================================= */
 
 .nav-container {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
     width: 100%;
     background: #f4c76b;
-    border-bottom: 1px solid #b88624;
+    border-bottom: 2px solid #b88624;
+    box-shadow: 0 4px 15px #00000030;
 }
 
 nav {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: center;
-    justify-content: flex-end;
+    justify-content: flex-start;
     gap: 4px;
     width: 100%;
     padding: 10px 3%;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #b88624 #f4c76b;
+}
+
+nav a:first-child {
+    margin-left: auto;
 }
 
 nav a {
+    flex-shrink: 0;
     white-space: nowrap;
     font-size: 16px;
     font-weight: 750;
@@ -86,10 +108,15 @@ nav a.active {
     box-shadow: inset 0 -4px #b88624;
 }
 
-/* 03. HEADER DESIGN */
+
+/* =========================================
+   03. COMMON HEADER DESIGN
+========================================= */
 
 header {
-    background: linear-gradient(110deg, #102040, #152A55, #1A346A);
+    background: linear-gradient(
+        110deg, #102040, #152A55, #1A346A
+    );
     color: white;
     border-bottom: 3px solid #b88624;
     box-shadow: 0 4px 20px #00000025;
@@ -124,10 +151,13 @@ header {
     margin-top: 5px;
 }
 
-/* 04. AI BRAIN CIRCULAR FLOW */
+
+/* =========================================
+   04. ANIMATED AI BRAIN
+========================================= */
 
 .ai-visual {
-    width: 600px;
+    width: 550px;
     max-width: 100%;
     flex-shrink: 0;
 }
@@ -171,7 +201,10 @@ header {
     }
 }
 
-/* 05. MAIN CONTENT */
+
+/* =========================================
+   05. MAIN CONTENT
+========================================= */
 
 main {
     max-width: 1450px;
@@ -207,10 +240,15 @@ h3 {
     color: #172b40;
 }
 
-/* 06. ABOUT ME */
+
+/* =========================================
+   06. ABOUT ME SECTION
+========================================= */
 
 .hero {
-    background: linear-gradient(120deg, #dce6ef, #c4d3e2, #b1c4d7);
+    background: linear-gradient(
+        120deg, #dce6ef, #c4d3e2, #b1c4d7
+    );
     border: 2px solid #849bb3;
     border-bottom: 5px solid #d4a437;
     border-radius: 18px;
@@ -310,7 +348,10 @@ h3 {
     line-height: 1.65;
 }
 
-/* 07. BUTTONS AND CV DOWNLOAD */
+
+/* =========================================
+   07. BUTTONS AND CV DOWNLOAD
+========================================= */
 
 .button {
     display: inline-flex;
@@ -355,7 +396,10 @@ h3 {
     color: #f4c76b;
 }
 
-/* 08. RESEARCH INTEREST TAGS */
+
+/* =========================================
+   08. RESEARCH INTEREST TAGS
+========================================= */
 
 .research-tags {
     display: flex;
@@ -380,16 +424,22 @@ h3 {
     color: white;
 }
 
-/* 09. PORTFOLIO CARDS */
+
+/* =========================================
+   09. PORTFOLIO CARDS
+========================================= */
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 270px), 1fr));
     gap: 24px;
 }
 
 .card {
-    background: linear-gradient(145deg, #d5e0eb, #b9cadb);
+    background: linear-gradient(
+        145deg, #d5e0eb, #b9cadb
+    );
     border: 2px solid #8da3b9;
     border-top: 5px solid #b88624;
     border-radius: 14px;
@@ -399,7 +449,9 @@ h3 {
 }
 
 .card:hover {
-    background: linear-gradient(145deg, #c6d7e8, #a7bed4);
+    background: linear-gradient(
+        145deg, #c6d7e8, #a7bed4
+    );
     transform: translateY(-6px);
     box-shadow: 0 15px 30px #1e293b40;
 }
@@ -432,7 +484,10 @@ h3 {
     color: #334155;
 }
 
-/* 10. GALLERY */
+
+/* =========================================
+   10. GALLERY DESIGN
+========================================= */
 
 .gallery-card {
     padding: 15px;
@@ -451,7 +506,9 @@ h3 {
     min-height: 220px;
     display: grid;
     place-items: center;
-    background: linear-gradient(135deg, #b5c7d9, #94abc2);
+    background: linear-gradient(
+        135deg, #b5c7d9, #94abc2
+    );
     border: 2px dashed #64748b;
     border-radius: 10px;
     text-align: center;
@@ -468,10 +525,15 @@ h3 {
     margin: 5px 8px 10px;
 }
 
-/* 11. CONTACT US */
+
+/* =========================================
+   11. CONTACT US
+========================================= */
 
 .contact-preview {
-    background: linear-gradient(120deg, #c2d2e2, #aabfd4);
+    background: linear-gradient(
+        120deg, #c2d2e2, #aabfd4
+    );
     border: 2px solid #849bb3;
     border-radius: 18px;
     padding: 30px;
@@ -517,7 +579,10 @@ h3 {
     text-decoration: underline;
 }
 
-/* 12. SOCIAL MEDIA ICONS */
+
+/* =========================================
+   12. SOCIAL MEDIA CONNECTIVITY
+========================================= */
 
 .social-section {
     margin-top: 25px;
@@ -562,7 +627,9 @@ h3 {
 }
 
 .instagram {
-    background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+    background: linear-gradient(
+        135deg, #833ab4, #fd1d1d, #fcb045
+    );
 }
 
 .facebook {
@@ -585,7 +652,20 @@ h3 {
     background: #087f70;
 }
 
-/* 13. FOOTER */
+/* WHATSAPP CONNECTIVITY */
+
+.whatsapp {
+    background: #128C7E;
+}
+
+.whatsapp:hover {
+    background: #075E54;
+}
+
+
+/* =========================================
+   13. COMMON FOOTER
+========================================= */
 
 footer {
     background: #1e293b;
@@ -625,22 +705,16 @@ footer p {
     text-decoration: underline;
 }
 
-/* 14. MOBILE RESPONSIVE DESIGN */
 
-@media(max-width: 1050px) {
+/* =========================================
+   14. MOBILE RESPONSIVE DESIGN
+========================================= */
 
-    .brand-container {
-        flex-direction: column;
-        text-align: center;
+@media (max-width: 800px) {
+
+    html {
+        scroll-padding-top: 75px;
     }
-
-    .ai-visual {
-        width: 600px;
-        max-width: 100%;
-    }
-}
-
-@media(max-width: 800px) {
 
     .brand-container {
         flex-direction: column;
@@ -650,19 +724,25 @@ footer p {
     }
 
     .ai-visual {
-        width: 100%;
-        max-width: 600px;
+        width: 400px;
+        max-width: 100%;
     }
 
     nav {
-        justify-content: flex-end;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        overflow-x: auto;
         padding: 8px 10px;
+    }
+
+    nav a:first-child {
+        margin-left: 0;
     }
 
     nav a {
         font-size: 13px;
         padding: 8px 10px;
-        white-space: normal;
+        flex-shrink: 0;
     }
 
     main {
@@ -720,7 +800,12 @@ footer p {
     }
 }
 
-@media(prefers-reduced-motion: reduce) {
+
+/* =========================================
+   15. ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
 
     html {
         scroll-behavior: auto;
@@ -739,7 +824,11 @@ footer p {
 
 <body>
 
-<!-- TOP RIGHT NAVIGATION BAR -->
+
+<!-- ======================================
+     STICKY NAVIGATION BAR
+     ALWAYS VISIBLE WHILE SCROLLING
+======================================= -->
 
 <div class="nav-container">
 
@@ -771,11 +860,11 @@ footer p {
             Future Goals
         </a>
 
-        <a href="#gallery">
+        <a href="index.html#gallery">
             Gallery
         </a>
 
-        <a href="#contact">
+        <a href="index.html#contact">
             Contact Us
         </a>
 
@@ -783,7 +872,10 @@ footer p {
 
 </div>
 
-<!-- HEADER -->
+
+<!-- ======================================
+     COMMON HEADER
+======================================= -->
 
 <header>
 
@@ -801,14 +893,15 @@ footer p {
 
         </div>
 
-        <!-- AI BRAIN GRAPHIC -->
+
+        <!-- ANIMATED AI BRAIN GRAPHIC -->
 
         <div class="ai-visual">
 
-            <svg viewBox="-120 -70 600 355"
+            <svg viewBox="-115 -75 590 370"
                  xmlns="http://www.w3.org/2000/svg"
                  role="img"
-                 aria-label="Conceptual computational intelligence and feedback cycle">
+                 aria-label="Computational intelligence and feedback cycle">
 
                 <defs>
 
@@ -838,10 +931,12 @@ footer p {
 
                 </defs>
 
+
                 <!-- BRAIN BACKGROUND GLOW -->
 
                 <circle cx="180" cy="110" r="70"
                         fill="url(#brainGlow)"/>
+
 
                 <!-- ROTATING DIGITAL ORBIT -->
 
@@ -862,24 +957,34 @@ footer p {
 
                 </g>
 
-                <!-- CONNECTED CIRCULAR FLOW ARROWS -->
+
+                <!-- CIRCULAR FLOW ARROWS -->
 
                 <g fill="none"
                    stroke="#f4c76b"
                    stroke-width="1.5"
                    marker-end="url(#arrow)">
 
-                    <path d="M233 -31 L272 -23"/>
-                    <path d="M345 7 L395 66"/>
-                    <path d="M407 104 L394 171"/>
-                    <path d="M355 209 L305 236"/>
-                    <path d="M212 255 L153 255"/>
-                    <path d="M55 236 L5 209"/>
-                    <path d="M-34 171 L-47 104"/>
-                    <path d="M-35 66 L15 7"/>
-                    <path d="M108 -23 L127 -31"/>
+                    <path d="M235 -31 L265 -12"/>
+
+                    <path d="M334 18 L379 68"/>
+
+                    <path d="M394 102 L375 162"/>
+
+                    <path d="M339 197 L281 225"/>
+
+                    <path d="M199 243 L161 243"/>
+
+                    <path d="M77 226 L18 198"/>
+
+                    <path d="M-14 164 L-29 103"/>
+
+                    <path d="M-34 69 L18 19"/>
+
+                    <path d="M104 -14 L125 -30"/>
 
                 </g>
+
 
                 <!-- AI BRAIN LEFT HEMISPHERE -->
 
@@ -893,6 +998,7 @@ footer p {
                     stroke="#83c9ff"
                     stroke-width="2.5"/>
 
+
                 <!-- AI BRAIN RIGHT HEMISPHERE -->
 
                 <path
@@ -905,6 +1011,7 @@ footer p {
                     stroke="#83c9ff"
                     stroke-width="2.5"/>
 
+
                 <!-- NEURAL NETWORK CONNECTIONS -->
 
                 <g stroke="#83c9ff"
@@ -912,14 +1019,19 @@ footer p {
                    fill="none">
 
                     <path d="M137 79 L155 96 L143 124 L158 147"/>
+
                     <path d="M128 119 L155 96 L177 110"/>
+
                     <path d="M155 96 L158 65"/>
 
                     <path d="M223 79 L205 96 L217 124 L202 147"/>
+
                     <path d="M232 119 L205 96 L183 110"/>
+
                     <path d="M205 96 L202 65"/>
 
                 </g>
+
 
                 <!-- NEURAL NETWORK NODES -->
 
@@ -941,108 +1053,116 @@ footer p {
 
                 </g>
 
-                <!-- ENLARGED CIRCULAR FLOW LABELS -->
+
+                <!-- ENLARGED CIRCULAR FLOW BOXES -->
 
                 <g font-family="Segoe UI, Arial, sans-serif"
                    text-anchor="middle"
                    dominant-baseline="central">
 
+
                     <!-- THINK -->
 
-                    <rect x="130" y="-58"
-                          width="100" height="32" rx="8"
+                    <rect x="125" y="-47"
+                          width="110" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="180" y="-42">
+                    <text x="180" y="-31">
                         Think
                     </text>
 
+
                     <!-- ANALYZE -->
 
-                    <rect x="275" y="-28"
+                    <rect x="265" y="-14"
                           width="110" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="330" y="-12">
+                    <text x="320" y="2">
                         Analyze
                     </text>
 
+
                     <!-- UNDERSTAND -->
 
-                    <rect x="348" y="69"
-                          width="124" height="32" rx="8"
-                          fill="#334155" stroke="#f4c76b"/>
-
-                    <text x="410" y="85">
-                        Understand
-                    </text>
-
-                    <!-- APPLY INTELLIGENCE -->
-
-                    <rect x="315" y="174"
-                          width="150" height="32" rx="8"
-                          fill="#334155" stroke="#f4c76b"/>
-
-                    <text x="390" y="190">
-                        Apply Intelligence
-                    </text>
-
-                    <!-- INNOVATE -->
-
-                    <rect x="215" y="239"
-                          width="110" height="32" rx="8"
-                          fill="#334155" stroke="#f4c76b"/>
-
-                    <text x="270" y="255">
-                        Innovate
-                    </text>
-
-                    <!-- IMPLEMENT -->
-
-                    <rect x="30" y="239"
+                    <rect x="334" y="69"
                           width="120" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="90" y="255">
-                        Implement
+                    <text x="394" y="85">
+                        Understand
                     </text>
 
-                    <!-- EVALUATE RESULT -->
 
-                    <rect x="-105" y="174"
-                          width="150" height="32" rx="8"
+                    <!-- APPLY INTELLIGENCE -->
+
+                    <rect x="290" y="165"
+                          width="156" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="-30" y="190">
-                        Evaluate Result
+                    <text x="368" y="181">
+                        Apply Intelligence
                     </text>
 
-                    <!-- FEEDBACK -->
 
-                    <rect x="-105" y="69"
+                    <!-- INNOVATE -->
+
+                    <rect x="199" y="227"
                           width="110" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="-50" y="85">
+                    <text x="254" y="243">
+                        Innovate
+                    </text>
+
+
+                    <!-- IMPLEMENT -->
+
+                    <rect x="51" y="227"
+                          width="110" height="32" rx="8"
+                          fill="#334155" stroke="#f4c76b"/>
+
+                    <text x="106" y="243">
+                        Implement
+                    </text>
+
+
+                    <!-- EVALUATE RESULT -->
+
+                    <rect x="-79" y="165"
+                          width="142" height="32" rx="8"
+                          fill="#334155" stroke="#f4c76b"/>
+
+                    <text x="-8" y="181">
+                        Evaluate Result
+                    </text>
+
+
+                    <!-- FEEDBACK -->
+
+                    <rect x="-89" y="69"
+                          width="110" height="32" rx="8"
+                          fill="#334155" stroke="#f4c76b"/>
+
+                    <text x="-34" y="85">
                         Feedback
                     </text>
 
+
                     <!-- REFINE AND VALIDATE -->
 
-                    <rect x="-45" y="-28"
+                    <rect x="-35" y="-14"
                           width="150" height="32" rx="8"
                           fill="#334155" stroke="#f4c76b"/>
 
-                    <text x="30" y="-12">
+                    <text x="40" y="2">
                         Refine &amp; Validate
                     </text>
 
                 </g>
 
+
                 <text x="180" y="181"
-                      fill="#f4c76b"
-                      font-size="10"
-                      font-weight="700"
                       text-anchor="middle"
                       letter-spacing="2">
                     AI INTELLIGENCE
@@ -1056,11 +1176,20 @@ footer p {
 
 </header>
 
+
+<!-- ======================================
+     MAIN SCROLLABLE CONTENT
+======================================= -->
+
 <main>
 
-<!-- ABOUT ME -->
+
+<!-- ======================================
+     ABOUT ME
+======================================= -->
 
 <section class="hero" id="about-me">
+
 
     <!-- PROFILE PHOTO -->
 
@@ -1074,6 +1203,7 @@ footer p {
         <div class="profile-placeholder">
             My Profile Pic
         </div>
+
 
         <!-- CV DOWNLOAD -->
 
@@ -1090,6 +1220,7 @@ footer p {
         </a>
 
     </div>
+
 
     <!-- ABOUT ME CONTENT -->
 
@@ -1111,27 +1242,37 @@ footer p {
         </p>
 
         <p class="introduction">
+
             <strong>My Subject Expertise:</strong>
+
             Computer Science, Artificial Intelligence,
             Machine Learning, Mathematics, Statistics
             and Scientific Computing.
+
         </p>
 
         <p class="introduction">
+
             <strong>My Research Interests:</strong>
+
             I am interested in artificial intelligence,
             machine learning, statistical modeling and
             scientific computing, with a focus on understanding
             complex systems and developing computational
             solutions to real-world problems.
+
         </p>
 
         <p class="introduction">
+
             <strong>My Vision:</strong>
+
             I aspire to become a dedicated researcher and scientist,
             contributing to scientific discoveries and developing
             useful technologies that improve human life.
+
         </p>
+
 
         <a class="button" href="research.html">
 
@@ -1140,6 +1281,7 @@ footer p {
             Explore My Research
 
         </a>
+
 
         <a class="button button-light" href="#contact">
 
@@ -1153,13 +1295,19 @@ footer p {
 
 </section>
 
-<!-- EXPLORE MY PORTFOLIO -->
+
+<!-- ======================================
+     EXPLORE MY PORTFOLIO
+======================================= -->
 
 <section id="explore">
 
     <h2>Explore My Portfolio</h2>
 
     <div class="grid">
+
+
+        <!-- RESEARCH -->
 
         <article class="card">
 
@@ -1181,6 +1329,9 @@ footer p {
 
         </article>
 
+
+        <!-- SUBJECT EXPERTISE -->
+
         <article class="card">
 
             <a class="card-link" href="expertise.html">
@@ -1201,6 +1352,9 @@ footer p {
 
         </article>
 
+
+        <!-- PROJECTS -->
+
         <article class="card">
 
             <a class="card-link" href="projects.html">
@@ -1220,6 +1374,9 @@ footer p {
 
         </article>
 
+
+        <!-- PROFESSIONAL EXPERIENCE -->
+
         <article class="card">
 
             <a class="card-link" href="experience.html">
@@ -1238,6 +1395,9 @@ footer p {
             </a>
 
         </article>
+
+
+        <!-- FUTURE GOALS -->
 
         <article class="card">
 
@@ -1259,6 +1419,9 @@ footer p {
 
         </article>
 
+
+        <!-- GALLERY -->
+
         <article class="card">
 
             <a class="card-link" href="#gallery">
@@ -1277,6 +1440,9 @@ footer p {
             </a>
 
         </article>
+
+
+        <!-- CONTACT -->
 
         <article class="card">
 
@@ -1301,7 +1467,10 @@ footer p {
 
 </section>
 
-<!-- GALLERY SECTION -->
+
+<!-- ======================================
+     GALLERY SECTION
+======================================= -->
 
 <section id="gallery">
 
@@ -1313,6 +1482,9 @@ footer p {
     </p>
 
     <div class="grid">
+
+
+        <!-- RESEARCH ACTIVITIES -->
 
         <article class="card gallery-card">
 
@@ -1334,6 +1506,9 @@ footer p {
 
         </article>
 
+
+        <!-- CONFERENCES -->
+
         <article class="card gallery-card">
 
             <img class="photo"
@@ -1354,6 +1529,9 @@ footer p {
 
         </article>
 
+
+        <!-- PROFESSIONAL ACTIVITIES -->
+
         <article class="card gallery-card">
 
             <img class="photo"
@@ -1373,6 +1551,9 @@ footer p {
             </p>
 
         </article>
+
+
+        <!-- ACADEMIC JOURNEY -->
 
         <article class="card gallery-card">
 
@@ -1398,7 +1579,10 @@ footer p {
 
 </section>
 
-<!-- CONTACT US -->
+
+<!-- ======================================
+     CONTACT US
+======================================= -->
 
 <section class="contact-preview" id="contact">
 
@@ -1406,13 +1590,17 @@ footer p {
 
     <div class="contact-information">
 
+
         <!-- CONTACT ADDRESS -->
 
         <div class="contact-address">
 
             <h3>
+
                 <i class="fa-solid fa-location-dot"></i>
+
                 Contact Address
+
             </h3>
 
             <p><strong>Gaurav Kumar</strong></p>
@@ -1426,6 +1614,7 @@ footer p {
             <p>New Delhi, India - 110016</p>
 
         </div>
+
 
         <!-- EMAIL AND MOBILE NUMBER -->
 
@@ -1471,13 +1660,17 @@ footer p {
 
     </div>
 
-    <!-- SOCIAL MEDIA LINKS -->
+
+    <!-- ==================================
+         SOCIAL MEDIA CONNECTIVITY
+    =================================== -->
 
     <div class="social-section">
 
         <h3>Connect With Me</h3>
 
         <div class="social-links">
+
 
             <!-- LINKEDIN -->
 
@@ -1492,6 +1685,7 @@ footer p {
 
             </a>
 
+
             <!-- INSTAGRAM -->
 
             <a class="social-link instagram"
@@ -1504,6 +1698,7 @@ footer p {
                 Instagram
 
             </a>
+
 
             <!-- FACEBOOK -->
 
@@ -1518,6 +1713,7 @@ footer p {
 
             </a>
 
+
             <!-- GOOGLE SCHOLAR -->
 
             <a class="social-link scholar"
@@ -1530,6 +1726,7 @@ footer p {
                 Google Scholar
 
             </a>
+
 
             <!-- GITHUB -->
 
@@ -1544,6 +1741,7 @@ footer p {
 
             </a>
 
+
             <!-- YOUTUBE -->
 
             <a class="social-link youtube"
@@ -1556,6 +1754,7 @@ footer p {
                 YouTube
 
             </a>
+
 
             <!-- RESEARCHGATE -->
 
@@ -1570,6 +1769,22 @@ footer p {
 
             </a>
 
+
+            <!-- WHATSAPP CONNECTIVITY -->
+            <!-- REPLACE XXXXXXXXXX WITH YOUR NUMBER -->
+
+            <a class="social-link whatsapp"
+               href="https://wa.me/91XXXXXXXXXX"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Connect with me on WhatsApp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                WhatsApp
+
+            </a>
+
         </div>
 
     </div>
@@ -1578,7 +1793,10 @@ footer p {
 
 </main>
 
-<!-- FOOTER -->
+
+<!-- ======================================
+     COMMON FOOTER
+======================================= -->
 
 <footer>
 
@@ -1593,6 +1811,9 @@ footer p {
     <p>
         Intelligence · Computation · Scientific Discovery
     </p>
+
+
+    <!-- FOOTER NAVIGATION -->
 
     <div class="footer-links">
 
@@ -1620,11 +1841,11 @@ footer p {
             Future Goals
         </a>
 
-        <a href="#gallery">
+        <a href="index.html#gallery">
             Gallery
         </a>
 
-        <a href="#contact">
+        <a href="index.html#contact">
             Contact Us
         </a>
 
