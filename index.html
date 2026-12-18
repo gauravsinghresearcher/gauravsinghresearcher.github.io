@@ -1,14 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Home | The Computational Mind</title>
 
+<!-- SOCIAL MEDIA ICONS -->
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
 <style>
 
-/* ========== GLOBAL DESIGN ========== */
+/* =========================================
+   01. GLOBAL DESIGN
+========================================= */
 
 :root {
     --primary: #1e293b;
@@ -34,7 +42,7 @@ body {
         135deg, #b8c8d9, #cbd5e1, #a5b8cc
     );
     color: var(--text);
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.7;
 }
 
@@ -44,116 +52,177 @@ a {
 }
 
 a:focus-visible {
-    outline: 3px solid var(--accent);
+    outline: 3px solid #b88624;
     outline-offset: 4px;
 }
 
-/* ========== HEADER ========== */
+/* =========================================
+   02. HEADER DESIGN
+========================================= */
 
 header {
-    background: #1e293b;
-    color: #ffffff;
+    background: linear-gradient(
+        110deg, #172234, #1e293b, #334155
+    );
+    color: white;
     border-bottom: 3px solid #b88624;
     box-shadow: 0 4px 20px #00000025;
 }
 
 .brand-container {
-    padding: 25px 4% 18px;
+    max-width: 1600px;
+    margin: auto;
+    padding: 15px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand-content {
+    flex: 1;
 }
 
 .brand {
-    font-size: clamp(30px, 4vw, 45px);
+    font-size: clamp(30px, 4vw, 48px);
     font-weight: 850;
     letter-spacing: -0.8px;
-    color: #ffffff;
+    color: white;
 }
 
 .brand-subtitle {
-    font-size: 15px;
+    font-size: 13px;
     font-weight: 650;
     letter-spacing: 2px;
     color: #f4c76b;
+    margin-top: 5px;
 }
 
-/* ========== NAVIGATION BAR ========== */
+/* =========================================
+   03. AI BRAIN CIRCULAR FLOW
+========================================= */
+
+.ai-visual {
+    width: 370px;
+    max-width: 100%;
+    flex-shrink: 0;
+}
+
+.ai-visual svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.orbit {
+    transform-origin: 180px 110px;
+    animation: rotateOrbit 25s linear infinite;
+}
+
+.brain-node {
+    animation: nodePulse 2.5s ease-in-out infinite;
+}
+
+@keyframes rotateOrbit {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes nodePulse {
+    0%, 100% {
+        opacity: 0.5;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+/* =========================================
+   04. NAVIGATION BAR
+========================================= */
 
 .nav-container {
     width: 100%;
-    overflow-x: auto;
     background: #f4c76b;
     border-top: 1px solid #b88624;
 }
 
 nav {
     display: flex;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     align-items: center;
-    justify-content: flex-start;
-    gap: 5px;
-    width: max-content;
-    min-width: 100%;
-    padding: 12px 2%;
+    justify-content: flex-end;
+    gap: 4px;
+    width: 100%;
+    padding: 10px 3%;
 }
 
 nav a {
     white-space: nowrap;
-    flex-shrink: 0;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 750;
-    padding: 12px 13px;
-    border-radius: 8px;
+    padding: 10px 12px;
+    border-radius: 7px;
     color: #171717;
     transition: 0.25s ease;
 }
 
 nav a:hover {
     background: #1e293b;
-    color: #ffffff;
+    color: white;
 }
 
 nav a.active {
     background: #334155;
-    color: #ffffff;
+    color: white;
     box-shadow: inset 0 -4px #b88624;
 }
 
-/* ========== MAIN CONTENT ========== */
+/* =========================================
+   05. MAIN CONTENT
+========================================= */
 
 main {
     max-width: 1450px;
     margin: auto;
-    padding: 40px 30px 65px;
+    padding: 35px 30px 55px;
 }
 
 section {
-    margin-bottom: 45px;
+    margin-bottom: 40px;
 }
 
 h1 {
-    font-size: clamp(36px, 5vw, 55px);
+    font-size: clamp(32px, 4vw, 46px);
     font-weight: 850;
     line-height: 1.15;
-    margin: 15px 0;
+    margin: 12px 0;
     color: #1e293b;
 }
 
 h2 {
-    font-size: 32px;
+    font-size: 30px;
     font-weight: 800;
     color: #1e293b;
     border-left: 5px solid #b88624;
     padding-left: 15px;
-    margin-bottom: 25px;
+    margin-bottom: 22px;
 }
 
 h3 {
-    font-size: 22px;
+    font-size: 21px;
     font-weight: 750;
     line-height: 1.4;
     color: #172b40;
 }
 
-/* ========== ABOUT ME SECTION ========== */
+/* =========================================
+   06. ABOUT ME
+========================================= */
 
 .hero {
     background: linear-gradient(
@@ -162,11 +231,11 @@ h3 {
     border: 2px solid #849bb3;
     border-bottom: 5px solid #d4a437;
     border-radius: 18px;
-    padding: 40px;
+    padding: 30px;
     box-shadow: 0 10px 30px #1e293b25;
     display: flex;
     align-items: flex-start;
-    gap: 40px;
+    gap: 35px;
 }
 
 .hero-content {
@@ -174,18 +243,16 @@ h3 {
     min-width: 0;
 }
 
-/* ========== LEFT SIDE PROFILE PHOTO ========== */
-
 .profile-container {
-    flex: 0 0 230px;
+    flex: 0 0 220px;
     text-align: center;
-    padding-top: 10px;
+    padding-top: 8px;
 }
 
 .portrait {
     display: block;
-    width: 210px;
-    height: 270px;
+    width: 200px;
+    height: 255px;
     max-width: 100%;
     object-fit: cover;
     object-position: center top;
@@ -197,8 +264,8 @@ h3 {
 
 .profile-placeholder {
     display: none;
-    width: 210px;
-    height: 270px;
+    width: 200px;
+    height: 255px;
     max-width: 100%;
     margin: auto;
     place-items: center;
@@ -207,73 +274,76 @@ h3 {
     border-radius: 12px;
     padding: 15px;
     color: #334155;
-    font-size: 15px;
 }
 
 .profile-name {
-    font-size: 23px;
+    font-size: 22px;
     font-weight: 800;
-    margin: 15px 0 5px;
+    margin: 12px 0 4px;
     color: #1e293b;
 }
 
 .profile-role {
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 650;
     color: #334155;
+    line-height: 1.6;
 }
-
-/* ========== RIGHT SIDE ABOUT ME ========== */
 
 .tag {
     display: inline-block;
     background: #334155;
-    color: #ffffff;
+    color: white;
     border: 1px solid #64748b;
-    border-radius: 8px;
-    padding: 8px 20px;
-    font-size: 23px;
+    border-radius: 7px;
+    padding: 5px 17px;
+    font-size: 21px;
     font-weight: 800;
-    letter-spacing: 1px;
 }
 
 .designation {
-    font-size: 19px;
+    font-size: 18px;
     font-weight: 700;
     color: #334155;
-    margin-bottom: 25px;
+    margin: 10px 0 15px;
 }
 
 .introduction {
-    font-size: 17px;
-    line-height: 1.85;
+    font-size: 15.5px;
+    line-height: 1.7;
     color: #171717;
-    margin-bottom: 18px;
+    margin: 10px 0;
+    text-align: justify;
 }
 
 .research-philosophy {
     background: #334155;
-    color: #ffffff;
+    color: white;
     border-left: 5px solid #f4c76b;
-    border-radius: 8px;
-    padding: 20px 24px;
-    margin: 25px 0;
-    font-size: 17px;
-    line-height: 1.8;
+    border-radius: 7px;
+    padding: 13px 18px;
+    margin: 17px 0;
+    font-size: 15px;
+    line-height: 1.65;
 }
 
-/* ========== BUTTONS ========== */
+/* =========================================
+   07. BUTTONS AND CV DOWNLOAD
+========================================= */
 
 .button {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
     background: #334155;
-    color: #ffffff;
+    color: white;
     border: 1px solid #64748b;
-    padding: 12px 22px;
-    border-radius: 9px;
-    font-size: 16px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 15px;
     font-weight: 700;
-    margin: 8px 8px 0 0;
+    margin: 6px 6px 0 0;
     transition: 0.25s ease;
 }
 
@@ -290,35 +360,50 @@ h3 {
 
 .button-light:hover {
     background: #334155;
-    color: #ffffff;
+    color: white;
 }
 
-/* ========== RESEARCH TOPICS ========== */
+.cv-button {
+    background: #f4c76b;
+    color: #1e293b;
+    border: 2px solid #b88624;
+}
+
+.cv-button:hover {
+    background: #1e293b;
+    color: #f4c76b;
+}
+
+/* =========================================
+   08. RESEARCH INTEREST TAGS
+========================================= */
 
 .research-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
-    margin: 22px 0;
+    gap: 7px;
+    margin: 15px 0;
 }
 
 .research-tag {
     background: #b9cbdc;
     color: #172b40;
-    padding: 7px 14px;
+    padding: 5px 11px;
     border: 1px solid #829ab2;
     border-radius: 20px;
-    font-size: 14px;
+    font-size: 12px;
     font-weight: 650;
     transition: 0.25s ease;
 }
 
 .research-tag:hover {
     background: #334155;
-    color: #ffffff;
+    color: white;
 }
 
-/* ========== PORTFOLIO CARDS ========== */
+/* =========================================
+   09. PORTFOLIO CARDS
+========================================= */
 
 .grid {
     display: grid;
@@ -343,15 +428,12 @@ h3 {
     background: linear-gradient(
         145deg, #c6d7e8, #a7bed4
     );
-    border-color: #64748b;
-    border-top-color: #d4a437;
     transform: translateY(-6px);
     box-shadow: 0 15px 30px #1e293b40;
 }
 
 .card h3 {
     margin: 5px 0 12px;
-    color: #172b40;
 }
 
 .card p {
@@ -372,7 +454,15 @@ h3 {
     color: #475569;
 }
 
-/* ========== GALLERY ========== */
+.card-icon {
+    float: right;
+    font-size: 25px;
+    color: #334155;
+}
+
+/* =========================================
+   10. GALLERY
+========================================= */
 
 .gallery-card {
     padding: 15px;
@@ -410,7 +500,9 @@ h3 {
     margin: 5px 8px 10px;
 }
 
-/* ========== CONTACT SECTION ========== */
+/* =========================================
+   11. CONTACT US
+========================================= */
 
 .contact-preview {
     background: linear-gradient(
@@ -418,7 +510,7 @@ h3 {
     );
     border: 2px solid #849bb3;
     border-radius: 18px;
-    padding: 40px;
+    padding: 30px;
     box-shadow: 0 8px 25px #1e293b30;
 }
 
@@ -426,63 +518,122 @@ h3 {
     margin-top: 0;
 }
 
-.contact-grid {
+.contact-information {
     display: grid;
-    grid-template-columns:
-        repeat(auto-fit, minmax(min(100%, 240px), 1fr));
-    gap: 20px;
-}
-
-.contact-item {
-    background: #cbd8e5;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    background: #d5e0eb;
     border: 1px solid #849bb3;
     border-radius: 12px;
-    padding: 22px;
+    padding: 25px;
+}
+
+.contact-address h3,
+.contact-details h3 {
+    margin: 0 0 15px;
+}
+
+.contact-address p {
+    margin: 4px 0;
+}
+
+.contact-details p {
+    margin: 10px 0;
     overflow-wrap: anywhere;
 }
 
-.contact-item h3 {
-    margin-top: 0;
-    margin-bottom: 10px;
+.contact-details i,
+.contact-address i {
+    color: #334155;
+    width: 23px;
 }
 
-.contact-item p {
-    margin: 5px 0;
-    font-size: 16px;
-}
-
-.contact-item a:hover {
+.contact-details a:hover {
+    color: #175c9e;
     text-decoration: underline;
+}
+
+/* =========================================
+   12. SOCIAL MEDIA ICONS
+========================================= */
+
+.social-section {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #849bb3;
+}
+
+.social-section h3 {
+    margin-top: 0;
 }
 
 .social-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 12px;
 }
 
-.social-links a {
-    display: inline-block;
-    background: #334155;
-    color: #ffffff;
-    padding: 7px 12px;
-    border-radius: 6px;
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 15px;
+    color: white;
+    border-radius: 8px;
     font-size: 14px;
     font-weight: 650;
+    transition: 0.25s ease;
 }
 
-.social-links a:hover {
-    background: #1e293b;
-    color: #f4c76b;
+.social-link i {
+    font-size: 21px;
 }
 
-/* ========== FOOTER ========== */
+.social-link:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px #1e293b40;
+    filter: brightness(1.12);
+}
+
+.linkedin {
+    background: #0077b5;
+}
+
+.instagram {
+    background: linear-gradient(
+        135deg, #833ab4, #fd1d1d, #fcb045
+    );
+}
+
+.facebook {
+    background: #1877f2;
+}
+
+.scholar {
+    background: #4285f4;
+}
+
+.github {
+    background: #24292e;
+}
+
+.youtube {
+    background: #ff0000;
+}
+
+.researchgate {
+    background: #087f70;
+}
+
+/* =========================================
+   13. FOOTER
+========================================= */
 
 footer {
     background: #1e293b;
-    color: #ffffff;
+    color: white;
     border-top: 4px solid #b88624;
-    padding: 35px 20px;
+    padding: 30px 20px;
     text-align: center;
 }
 
@@ -493,7 +644,7 @@ footer {
 }
 
 footer p {
-    font-size: 15px;
+    font-size: 14px;
     margin: 6px 0;
 }
 
@@ -506,9 +657,9 @@ footer p {
 }
 
 .footer-links a {
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 700;
-    color: #ffffff;
+    color: white;
 }
 
 .footer-links a:hover {
@@ -516,9 +667,32 @@ footer p {
     text-decoration: underline;
 }
 
-/* ========== MOBILE RESPONSIVE DESIGN ========== */
+/* =========================================
+   14. MOBILE RESPONSIVE DESIGN
+========================================= */
 
 @media(max-width: 800px) {
+
+    .brand-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 5px;
+        padding: 20px 15px;
+    }
+
+    .ai-visual {
+        width: 300px;
+    }
+
+    nav {
+        justify-content: flex-end;
+        padding: 8px 10px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
 
     main {
         padding: 25px 18px 45px;
@@ -527,8 +701,8 @@ footer p {
     .hero {
         flex-direction: column;
         align-items: center;
-        padding: 25px;
-        gap: 25px;
+        padding: 22px;
+        gap: 20px;
     }
 
     .profile-container {
@@ -542,33 +716,50 @@ footer p {
 
     .portrait,
     .profile-placeholder {
-        width: 160px;
-        height: 205px;
+        width: 155px;
+        height: 200px;
     }
 
     .designation {
-        font-size: 17px;
-    }
-
-    .introduction {
         font-size: 16px;
     }
 
-    nav {
-        justify-content: flex-start;
-    }
-
-    nav a {
+    .introduction {
         font-size: 15px;
-        padding: 10px 12px;
+        text-align: left;
     }
 
     h2 {
-        font-size: 26px;
+        font-size: 25px;
     }
 
     .contact-preview {
-        padding: 25px;
+        padding: 20px;
+    }
+
+    .contact-information {
+        grid-template-columns: 1fr;
+        padding: 18px;
+        gap: 20px;
+    }
+
+    .social-link {
+        font-size: 13px;
+        padding: 9px 12px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
     }
 }
 
@@ -577,21 +768,206 @@ footer p {
 
 <body>
 
-<!-- ========== HEADER ========== -->
+<!-- =====================================
+     HEADER
+====================================== -->
 
 <header>
 
     <div class="brand-container">
 
-        <a class="brand" href="index.html">
-            The Computational Mind
-        </a>
+        <div class="brand-content">
 
-        <div class="brand-subtitle">
-            INTELLIGENCE · COMPUTATION · SCIENTIFIC DISCOVERY
+            <a class="brand" href="index.html">
+                The Computational Mind
+            </a>
+
+            <div class="brand-subtitle">
+                PERSONAL ACADEMIC &amp; RESEARCH PORTFOLIO
+            </div>
+
+        </div>
+
+        <!-- AI BRAIN GRAPHIC -->
+
+        <div class="ai-visual">
+
+            <svg viewBox="0 0 360 225"
+                 xmlns="http://www.w3.org/2000/svg"
+                 role="img"
+                 aria-label="AI Brain: Intelligence, Computation and Scientific Discovery">
+
+                <defs>
+
+                    <marker id="arrow"
+                            markerWidth="8"
+                            markerHeight="8"
+                            refX="6"
+                            refY="3"
+                            orient="auto">
+
+                        <path d="M0,0 L6,3 L0,6 Z"
+                              fill="#f4c76b"/>
+
+                    </marker>
+
+                    <radialGradient id="brainGlow">
+
+                        <stop offset="0%"
+                              stop-color="#4285f4"
+                              stop-opacity="0.3"/>
+
+                        <stop offset="100%"
+                              stop-color="#4285f4"
+                              stop-opacity="0"/>
+
+                    </radialGradient>
+
+                </defs>
+
+                <!-- BRAIN BACKGROUND GLOW -->
+
+                <circle cx="180" cy="110" r="70"
+                        fill="url(#brainGlow)"/>
+
+                <!-- ROTATING DIGITAL ORBIT -->
+
+                <g class="orbit">
+
+                    <circle cx="180" cy="110" r="64"
+                            fill="none"
+                            stroke="#83c9ff"
+                            stroke-width="1"
+                            stroke-dasharray="4 8"
+                            opacity="0.65"/>
+
+                    <circle cx="180" cy="46" r="4"
+                            fill="#f4c76b"/>
+
+                    <circle cx="180" cy="174" r="4"
+                            fill="#83c9ff"/>
+
+                </g>
+
+                <!-- CIRCULAR FLOW ARROWS -->
+
+                <g fill="none"
+                   stroke="#f4c76b"
+                   stroke-width="1.8"
+                   marker-end="url(#arrow)">
+
+                    <path d="M210 30 Q290 40 305 95"/>
+
+                    <path d="M305 125 Q285 190 205 195"/>
+
+                    <path d="M145 195 Q55 165 65 100 Q70 45 145 30"/>
+
+                </g>
+
+                <!-- AI BRAIN LEFT HEMISPHERE -->
+
+                <path
+                d="M177 63
+                   C157 45 136 59 137 79
+                   C116 84 115 108 128 119
+                   C118 140 141 160 158 147
+                   C166 163 177 151 177 137 Z"
+                fill="#263d56"
+                stroke="#83c9ff"
+                stroke-width="2.5"/>
+
+                <!-- AI BRAIN RIGHT HEMISPHERE -->
+
+                <path
+                d="M183 63
+                   C203 45 224 59 223 79
+                   C244 84 245 108 232 119
+                   C242 140 219 160 202 147
+                   C194 163 183 151 183 137 Z"
+                fill="#263d56"
+                stroke="#83c9ff"
+                stroke-width="2.5"/>
+
+                <!-- NEURAL NETWORK CONNECTIONS -->
+
+                <g stroke="#83c9ff"
+                   stroke-width="1.7"
+                   fill="none">
+
+                    <path d="M137 79 L155 96 L143 124 L158 147"/>
+
+                    <path d="M128 119 L155 96 L177 110"/>
+
+                    <path d="M155 96 L158 65"/>
+
+                    <path d="M223 79 L205 96 L217 124 L202 147"/>
+
+                    <path d="M232 119 L205 96 L183 110"/>
+
+                    <path d="M205 96 L202 65"/>
+
+                </g>
+
+                <!-- NEURAL NETWORK NODES -->
+
+                <g class="brain-node"
+                   fill="#f4c76b">
+
+                    <circle cx="137" cy="79" r="4"/>
+                    <circle cx="155" cy="96" r="4"/>
+                    <circle cx="143" cy="124" r="4"/>
+                    <circle cx="158" cy="147" r="4"/>
+                    <circle cx="177" cy="110" r="4"/>
+                    <circle cx="158" cy="65" r="4"/>
+
+                    <circle cx="223" cy="79" r="4"/>
+                    <circle cx="205" cy="96" r="4"/>
+                    <circle cx="217" cy="124" r="4"/>
+                    <circle cx="202" cy="147" r="4"/>
+                    <circle cx="183" cy="110" r="4"/>
+                    <circle cx="202" cy="65" r="4"/>
+
+                </g>
+
+                <!-- CIRCULAR FLOW LABELS -->
+
+                <g fill="#ffffff"
+                   font-family="Segoe UI, Arial, sans-serif"
+                   font-weight="700"
+                   font-size="11"
+                   text-anchor="middle">
+
+                    <text x="180" y="18">
+                        INTELLIGENCE
+                    </text>
+
+                    <text x="295" y="113">
+                        COMPUTATION
+                    </text>
+
+                    <text x="180" y="215">
+                        SCIENTIFIC DISCOVERY
+                    </text>
+
+                </g>
+
+                <text x="180"
+                      y="181"
+                      fill="#f4c76b"
+                      font-size="10"
+                      font-weight="700"
+                      text-anchor="middle"
+                      letter-spacing="2">
+                    AI &amp; SCIENCE
+                </text>
+
+            </svg>
+
         </div>
 
     </div>
+
+    <!-- RIGHT ALIGNED NAVIGATION -->
 
     <div class="nav-container">
 
@@ -639,11 +1015,13 @@ footer p {
 
 <main>
 
-<!-- ========== ABOUT ME SECTION ========== -->
+<!-- =====================================
+     ABOUT ME
+====================================== -->
 
 <section class="hero" id="about-me">
 
-    <!-- LEFT SIDE PASSPORT SIZE PHOTO -->
+    <!-- LEFT SIDE PROFILE PHOTO -->
 
     <div class="profile-container">
 
@@ -661,16 +1039,28 @@ footer p {
         </div>
 
         <div class="profile-role">
-            Research Associate
+            Research Associate, IIT Delhi
             <br>
-            IIT Delhi
-            <br><br>
             M.Tech, IIT Kanpur
         </div>
 
+        <!-- CV DOWNLOAD BUTTON -->
+
+        <a class="button cv-button"
+           href="CV.pdf"
+           download="Gaurav_Kumar_CV.pdf">
+
+            <i class="fa-solid fa-file-pdf"></i>
+
+            My CV
+
+            <i class="fa-solid fa-download"></i>
+
+        </a>
+
     </div>
 
-    <!-- RIGHT SIDE ABOUT ME CONTENT -->
+    <!-- RIGHT SIDE ABOUT ME -->
 
     <div class="hero-content">
 
@@ -688,34 +1078,49 @@ footer p {
         </p>
 
         <p class="introduction">
-            I am Gaurav Kumar, a researcher with a strong interest in Computer Science, Artificial Intelligence, Machine Learning, Statistical Modeling, and Computational Science.
+
+            I am a researcher interested in Computer Science,
+            Artificial Intelligence, Machine Learning,
+            Statistical Modeling, and Computational Science.
+            Currently, I work as a Research Associate at IIT Delhi.
+
         </p>
 
         <p class="introduction">
-            I completed my schooling at Jawahar Navodaya Vidyalaya (JNV), Muzaffarpur, Bihar, in 2014, followed by a B.Tech/B.E. in Computer Science and Engineering from LNCT, Bhopal, affiliated with Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), in 2018. I completed my M.Tech in Space Science and Engineering from IIT Kanpur in 2026.
+
+            I completed my schooling at Jawahar Navodaya
+            Vidyalaya, Muzaffarpur (2014), undergraduate studies
+            in Computer Science and Engineering from LNCT,
+            Bhopal, affiliated with RGPV (2018), and M.Tech
+            in Space Science and Engineering from IIT Kanpur
+            (2026).
+
         </p>
 
         <p class="introduction">
-            Currently, I am working as a Research Associate at IIT Delhi. My academic and professional background encompasses Artificial Intelligence, Machine Learning, Deep Learning, Data Science, Natural Language Processing, Large Language Models, Bayesian Inference, Agent-Based Modeling, and Algorithms.
-        </p>
 
-        <p class="introduction">
-            I have always been fascinated by data, irrespective of its nature, source, or domain. I enjoy exploring hidden patterns, understanding complex systems, and solving real-world problems through mathematics, statistics, and computational intelligence.
-        </p>
+            My research focuses on understanding complex systems,
+            discovering hidden patterns in data, and developing
+            intelligent computational solutions. My long-term
+            vision is to develop human-centered AI agents for
+            behavioral analysis, early stress identification,
+            and personalized psychological support.
 
-        <p class="introduction">
-            My long-term research vision is to develop human-centered intelligent AI agents that can learn human behavioral, emotional, and sleep patterns, identify early signs of stress, estimate its severity, anticipate potential distress, and provide personalized support, particularly to young individuals facing career uncertainty, work pressure, and psychological challenges.
         </p>
 
         <div class="research-philosophy">
 
             <strong>
-                I believe the true potential of Artificial Intelligence lies not merely in automating human work, but in understanding human challenges and developing innovative solutions that improve human life.
+
+                I believe AI should not merely automate human
+                work, but understand human challenges and
+                improve human life.
+
             </strong>
 
         </div>
 
-        <!-- RESEARCH INTEREST TAGS -->
+        <!-- RESEARCH TAGS -->
 
         <div class="research-tags">
 
@@ -736,7 +1141,7 @@ footer p {
             </span>
 
             <span class="research-tag">
-                Natural Language Processing
+                NLP
             </span>
 
             <span class="research-tag">
@@ -759,21 +1164,33 @@ footer p {
                 Space Science
             </span>
 
+            <span class="research-tag">
+                Algorithms
+            </span>
+
         </div>
 
         <a class="button" href="research.html">
+
+            <i class="fa-solid fa-flask"></i>
             Explore My Research
+
         </a>
 
         <a class="button button-light" href="#contact">
+
+            <i class="fa-solid fa-envelope"></i>
             Get in Touch
+
         </a>
 
     </div>
 
 </section>
 
-<!-- ========== EXPLORE MY PORTFOLIO ========== -->
+<!-- =====================================
+     EXPLORE MY PORTFOLIO
+====================================== -->
 
 <section id="explore">
 
@@ -785,11 +1202,11 @@ footer p {
 
             <a class="card-link" href="research.html">
 
+                <i class="fa-solid fa-microscope card-icon"></i>
+
                 <div class="card-number">01</div>
 
-                <h3>
-                    Research Interests &amp; Publications
-                </h3>
+                <h3>Research Interests &amp; Publications</h3>
 
                 <p>
                     Research interests, academic thesis,
@@ -804,6 +1221,8 @@ footer p {
         <article class="card">
 
             <a class="card-link" href="expertise.html">
+
+                <i class="fa-solid fa-brain card-icon"></i>
 
                 <div class="card-number">02</div>
 
@@ -823,6 +1242,8 @@ footer p {
 
             <a class="card-link" href="projects.html">
 
+                <i class="fa-solid fa-code card-icon"></i>
+
                 <div class="card-number">03</div>
 
                 <h3>Projects</h3>
@@ -840,6 +1261,8 @@ footer p {
 
             <a class="card-link" href="experience.html">
 
+                <i class="fa-solid fa-briefcase card-icon"></i>
+
                 <div class="card-number">04</div>
 
                 <h3>Professional Experience</h3>
@@ -856,6 +1279,8 @@ footer p {
         <article class="card">
 
             <a class="card-link" href="goals.html">
+
+                <i class="fa-solid fa-bullseye card-icon"></i>
 
                 <div class="card-number">05</div>
 
@@ -875,6 +1300,8 @@ footer p {
 
             <a class="card-link" href="#gallery">
 
+                <i class="fa-solid fa-images card-icon"></i>
+
                 <div class="card-number">06</div>
 
                 <h3>Gallery</h3>
@@ -892,13 +1319,15 @@ footer p {
 
             <a class="card-link" href="#contact">
 
+                <i class="fa-solid fa-address-card card-icon"></i>
+
                 <div class="card-number">07</div>
 
                 <h3>Contact Us</h3>
 
                 <p>
-                    Contact address, personal and professional
-                    email addresses and social media profiles.
+                    Contact information, email addresses,
+                    research profiles and social media.
                 </p>
 
             </a>
@@ -909,7 +1338,9 @@ footer p {
 
 </section>
 
-<!-- ========== GALLERY SECTION ========== -->
+<!-- =====================================
+     GALLERY SECTION
+====================================== -->
 
 <section id="gallery">
 
@@ -1006,89 +1437,181 @@ footer p {
 
 </section>
 
-<!-- ========== CONTACT US SECTION ========== -->
+<!-- =====================================
+     CONTACT US
+====================================== -->
 
 <section class="contact-preview" id="contact">
 
     <h2>Contact Us</h2>
 
-    <div class="contact-grid">
+    <div class="contact-information">
 
-        <!-- REPLACE WITH YOUR ADDRESS -->
+        <!-- ADDRESS -->
 
-        <div class="contact-item">
+        <div class="contact-address">
 
-            <h3>Contact Address</h3>
+            <h3>
 
-            <p>Gaurav Kumar</p>
+                <i class="fa-solid fa-location-dot"></i>
+                Contact Address
+
+            </h3>
+
+            <p><strong>Gaurav Kumar</strong></p>
+
             <p>Research Associate</p>
+
+            <p>Indian Institute of Technology Delhi</p>
+
             <p>Department / Office Address</p>
-            <p>New Delhi, India</p>
-            <p>PIN Code: XXXXXX</p>
+
+            <p>New Delhi, India - 110016</p>
 
         </div>
 
-        <!-- REPLACE WITH PROFESSIONAL EMAIL -->
+        <!-- EMAIL AND MOBILE NUMBER -->
 
-        <div class="contact-item">
+        <div class="contact-details">
 
-            <h3>Professional Email</h3>
+            <h3>Contact Information</h3>
 
             <p>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <strong>Professional Email:</strong>
+
                 <a href="mailto:professional@example.com">
                     professional@example.com
                 </a>
+
             </p>
 
-        </div>
-
-        <!-- REPLACE WITH PERSONAL EMAIL -->
-
-        <div class="contact-item">
-
-            <h3>Personal Email</h3>
-
             <p>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <strong>Personal Email:</strong>
+
                 <a href="mailto:personal@example.com">
                     personal@example.com
                 </a>
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-phone"></i>
+
+                <strong>Mobile Number:</strong>
+
+                <span>+91 XXXXXXXXXX</span>
+
             </p>
 
         </div>
 
-        <!-- REPLACE WITH ACTUAL SOCIAL MEDIA LINKS -->
+    </div>
 
-        <div class="contact-item">
+    <!-- SOCIAL MEDIA LINKS -->
 
-            <h3>Social Media &amp; Research Profiles</h3>
+    <div class="social-section">
 
-            <div class="social-links">
+        <h3>Connect With Me</h3>
 
-                <a href="https://example.com/linkedin"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    LinkedIn
-                </a>
+        <div class="social-links">
 
-                <a href="https://example.com/github"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    GitHub
-                </a>
+            <!-- LINKEDIN -->
 
-                <a href="https://example.com/scholar"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Google Scholar
-                </a>
+            <a class="social-link linkedin"
+               href="https://www.linkedin.com/"
+               target="_blank"
+               rel="noopener noreferrer">
 
-                <a href="https://example.com/researchgate"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    ResearchGate
-                </a>
+                <i class="fa-brands fa-linkedin"></i>
 
-            </div>
+                LinkedIn
+
+            </a>
+
+            <!-- INSTAGRAM -->
+
+            <a class="social-link instagram"
+               href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i class="fa-brands fa-instagram"></i>
+
+                Instagram
+
+            </a>
+
+            <!-- FACEBOOK -->
+
+            <a class="social-link facebook"
+               href="https://www.facebook.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i class="fa-brands fa-facebook"></i>
+
+                Facebook
+
+            </a>
+
+            <!-- GOOGLE SCHOLAR -->
+
+            <a class="social-link scholar"
+               href="https://scholar.google.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+                Google Scholar
+
+            </a>
+
+            <!-- GITHUB -->
+
+            <a class="social-link github"
+               href="https://github.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i class="fa-brands fa-github"></i>
+
+                GitHub
+
+            </a>
+
+            <!-- YOUTUBE -->
+
+            <a class="social-link youtube"
+               href="https://www.youtube.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i class="fa-brands fa-youtube"></i>
+
+                YouTube
+
+            </a>
+
+            <!-- RESEARCHGATE -->
+
+            <a class="social-link researchgate"
+               href="https://www.researchgate.net/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i class="fa-brands fa-researchgate"></i>
+
+                ResearchGate
+
+            </a>
 
         </div>
 
@@ -1098,7 +1621,9 @@ footer p {
 
 </main>
 
-<!-- ========== FOOTER ========== -->
+<!-- =====================================
+     FOOTER
+====================================== -->
 
 <footer>
 
@@ -1116,37 +1641,25 @@ footer p {
 
     <div class="footer-links">
 
-        <a href="index.html">
-            Home
-        </a>
+        <a href="index.html">Home</a>
 
         <a href="research.html">
             Research Interests &amp; Publications
         </a>
 
-        <a href="expertise.html">
-            Subject Expertise
-        </a>
+        <a href="expertise.html">Subject Expertise</a>
 
-        <a href="projects.html">
-            Projects
-        </a>
+        <a href="projects.html">Projects</a>
 
         <a href="experience.html">
             Professional Experience
         </a>
 
-        <a href="goals.html">
-            Future Goals
-        </a>
+        <a href="goals.html">Future Goals</a>
 
-        <a href="#gallery">
-            Gallery
-        </a>
+        <a href="#gallery">Gallery</a>
 
-        <a href="#contact">
-            Contact Us
-        </a>
+        <a href="#contact">Contact Us</a>
 
     </div>
 
