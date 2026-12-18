@@ -2,22 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Home | Gaurav Research Lab</title>
 
 <style>
-
-/* ================= GLOBAL DESIGN ================= */
-
 :root {
-    --primary: #17365d;
-    --secondary: #356c9b;
-    --background: #edf4fa;
-    --text: #243247;
-    --white: #ffffff;
-    --border: #d5e2ef;
-    --accent: #b58a43;
+    --primary: #76245f;
+    --secondary: #b0448c;
+    --text: #393047;
+    --border: #e7d5e8;
 }
 
 * {
@@ -30,16 +23,12 @@ html {
 
 body {
     margin: 0;
-    background: linear-gradient(
-        135deg,
-        #e5eff9,
-        #f5f9fc,
-        #eaf2fa
-    );
-    color: var(--text);
     font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(120deg,
+        #fff0f7, #f5efff, #edf6ff);
+    color: var(--text);
     font-size: 17px;
-    line-height: 1.75;
+    line-height: 1.7;
 }
 
 a {
@@ -48,69 +37,91 @@ a {
 }
 
 a:focus-visible {
-    outline: 3px solid var(--accent);
+    outline: 3px solid var(--secondary);
     outline-offset: 4px;
 }
 
-/* ================= HEADER ================= */
+/* HEADER */
 
 header {
-    background: #f8fbff;
-    border-bottom: 3px solid #356c9b;
-    padding: 22px 4%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 35px;
-    box-shadow: 0 3px 15px #17365d12;
+    background: linear-gradient(110deg,
+        #fce0ef, #eee3ff, #e5f2ff);
+    border-bottom: 3px solid #c16ba6;
+    box-shadow: 0 4px 20px #76245f12;
+}
+
+.brand-container {
+    padding: 25px 4% 18px;
 }
 
 .brand {
-    color: var(--primary);
-    font-size: 30px;
+    font-size: clamp(28px, 4vw, 42px);
     font-weight: 850;
-    letter-spacing: -0.7px;
-    flex-shrink: 0;
+    color: var(--primary);
+    letter-spacing: -0.8px;
 }
 
-/* ================= NAVIGATION ================= */
+.brand-subtitle {
+    font-size: 13px;
+    font-weight: 650;
+    color: #82647e;
+    letter-spacing: 2px;
+}
+
+/* SINGLE LINE NAVIGATION */
+
+.nav-container {
+    width: 100%;
+    overflow-x: auto;
+    background: #ffffffb5;
+    border-top: 1px solid var(--border);
+}
 
 nav {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-end;
+    flex-wrap: nowrap;
     align-items: center;
-    gap: 8px 14px;
-    max-width: 1000px;
+    justify-content: flex-end;
+    gap: 4px;
+    width: max-content;
+    min-width: 100%;
+    padding: 10px 2%;
 }
 
 nav a {
-    font-size: 15px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-size: 14px;
     font-weight: 750;
-    color: #17365d;
-    padding: 7px 10px;
-    border-radius: 6px;
-    transition: 0.2s ease;
+    padding: 10px 11px;
+    color: #59264f;
+    border-radius: 7px;
+    transition: 0.25s ease;
 }
 
-nav a:hover,
-nav a[aria-current="page"] {
-    background: #dceaf8;
-    color: #123b65;
-    box-shadow: inset 0 -3px #356c9b;
+nav a:hover {
+    background: #f5d9eb;
 }
 
-/* ================= MAIN CONTENT ================= */
+nav a.active {
+    background: #ead2f0;
+    box-shadow: inset 0 -3px #b0448c;
+}
+
+/* MAIN CONTENT */
 
 main {
-    max-width: 1300px;
+    max-width: 1400px;
     margin: auto;
-    padding: 40px 28px 70px;
-    min-height: 75vh;
+    padding: 40px 30px 65px;
+}
+
+section {
+    margin-bottom: 45px;
 }
 
 h1 {
-    font-size: clamp(36px, 5vw, 58px);
+    font-size: clamp(38px, 5vw, 65px);
     color: var(--primary);
     font-weight: 850;
     line-height: 1.15;
@@ -121,9 +132,9 @@ h2 {
     font-size: 30px;
     font-weight: 800;
     color: var(--primary);
-    border-left: 5px solid var(--secondary);
-    padding-left: 14px;
-    margin-top: 40px;
+    border-left: 5px solid #bd5b9c;
+    padding-left: 15px;
+    margin-bottom: 25px;
 }
 
 h3 {
@@ -133,88 +144,112 @@ h3 {
     line-height: 1.4;
 }
 
-section {
-    margin-bottom: 40px;
-}
-
-/* ================= PROFILE SECTION ================= */
+/* PROFILE SECTION */
 
 .hero {
-    background: linear-gradient(
-        120deg,
-        #ffffff,
-        #dcebf9
-    );
-    padding: 45px;
-    border-radius: 16px;
+    background: linear-gradient(120deg,
+        #ffffff, #f9e1ef, #e9e3ff, #e1efff);
     border: 1px solid var(--border);
-    border-bottom: 5px solid var(--secondary);
-    box-shadow: 0 8px 30px #17365d10;
-    display: flow-root;
+    border-bottom: 5px solid #bd5b9c;
+    border-radius: 22px;
+    padding: 45px;
+    box-shadow: 0 10px 35px #76245f12;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.hero-content {
+    flex: 1;
+    min-width: 0;
 }
 
 .tag {
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    text-transform: uppercase;
+    display: inline-block;
+    background: #ffffffb5;
     color: var(--secondary);
+    border: 1px solid #e8c9e1;
+    border-radius: 30px;
+    padding: 7px 15px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
 }
 
 .designation {
     font-size: 21px;
     font-weight: 700;
-    color: #254b78;
+    color: #6d3b70;
 }
 
-.research-fields {
+.introduction {
+    color: #69566f;
     font-size: 17px;
-    color: #425c75;
-    font-weight: 500;
+    max-width: 850px;
 }
 
 .portrait {
-    width: 175px;
-    height: 215px;
+    width: 200px;
+    height: 245px;
     object-fit: cover;
-    float: right;
-    margin: 0 0 20px 30px;
-    border-radius: 12px;
-    border: 4px solid white;
-    box-shadow: 0 5px 20px #17365d25;
+    border-radius: 18px;
+    border: 5px solid white;
+    box-shadow: 0 10px 30px #76245f25;
 }
 
-/* ================= BUTTONS ================= */
+/* BUTTONS */
 
 .button {
     display: inline-block;
-    background: var(--primary);
+    background: linear-gradient(120deg,
+        #8e387d, #b34b95);
     color: white;
-    padding: 11px 22px;
-    border-radius: 7px;
-    font-weight: 700;
+    padding: 12px 22px;
+    border-radius: 9px;
     font-size: 15px;
+    font-weight: 700;
     margin: 8px 8px 0 0;
-    transition: 0.2s ease;
+    transition: 0.25s ease;
 }
 
 .button:hover {
-    background: var(--secondary);
-    transform: translateY(-2px);
+    background: var(--primary);
+    transform: translateY(-3px);
 }
 
 .button-light {
     background: white;
     color: var(--primary);
-    border: 1px solid var(--secondary);
+    border: 1px solid #c990bc;
 }
 
 .button-light:hover {
-    background: #dceaf8;
+    background: #f4d9ed;
     color: var(--primary);
 }
 
-/* ================= CONTENT CARDS ================= */
+/* RESEARCH TOPICS */
+
+.research-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 22px 0;
+}
+
+.research-tag {
+    background: #ffffffc5;
+    color: var(--primary);
+    padding: 7px 14px;
+    border: 1px solid #e6cce2;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+/* CONTENT CARDS */
 
 .grid {
     display: grid;
@@ -226,62 +261,67 @@ section {
 .card {
     background: white;
     border: 1px solid var(--border);
-    border-radius: 12px;
+    border-top: 4px solid #c584b8;
+    border-radius: 15px;
     padding: 25px;
-    box-shadow: 0 5px 18px #17365d08;
+    box-shadow: 0 5px 20px #76245f08;
     transition: 0.25s ease;
 }
 
 .card:hover {
-    transform: translateY(-4px);
-    border-color: #87afd1;
-    box-shadow: 0 10px 25px #17365d15;
+    transform: translateY(-5px);
+    border-color: #c584b8;
+    box-shadow: 0 12px 30px #76245f15;
 }
 
 .card h3 {
-    margin-top: 5px;
-    margin-bottom: 10px;
+    margin: 5px 0 12px;
 }
 
 .card p {
-    font-size: 16px;
-    color: #53677d;
+    font-size: 15px;
+    color: #69566f;
     margin-bottom: 5px;
 }
 
-.card h3 a:hover {
-    color: var(--secondary);
+.card-link {
+    display: block;
+    height: 100%;
 }
 
-/* ================= GALLERY ================= */
+.card-number {
+    font-size: 13px;
+    color: #b34b95;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* GALLERY */
 
 .gallery-card {
     padding: 15px;
 }
 
 .photo {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
-    border-radius: 8px;
     display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
 }
 
 .placeholder {
-    min-height: 230px;
-    background: linear-gradient(
-        135deg,
-        #dce9f6,
-        #f0f6fc
-    );
-    border-radius: 8px;
-    border: 1px dashed #9ab5d0;
+    min-height: 220px;
     display: grid;
     place-items: center;
+    background: linear-gradient(135deg,
+        #f8dfef, #eee4ff, #e5efff);
+    border: 1px dashed #c69cbd;
+    border-radius: 10px;
+    color: #82647e;
     text-align: center;
-    color: #536d88;
     padding: 20px;
-    font-size: 15px;
+    font-size: 14px;
 }
 
 .gallery-card h3 {
@@ -292,98 +332,107 @@ section {
     margin: 5px 8px 10px;
 }
 
-/* ================= FOOTER ================= */
+/* CONTACT PREVIEW */
+
+.contact-preview {
+    background: linear-gradient(120deg,
+        #fbe3f0, #eee4ff, #e5efff);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+}
+
+.contact-preview h2 {
+    border: none;
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.contact-preview p {
+    color: #69566f;
+    max-width: 750px;
+    margin: 10px auto 20px;
+}
+
+/* FOOTER */
 
 footer {
-    background: #e0ebf6;
+    background: linear-gradient(120deg,
+        #f4dced, #eee4ff, #e5efff);
+    border-top: 2px solid #d4add0;
     color: var(--primary);
     padding: 30px 20px;
     text-align: center;
-    border-top: 2px solid #b6cde3;
 }
 
 .footer-brand {
-    font-size: 22px;
+    font-size: 23px;
     font-weight: 800;
 }
 
 footer p {
-    margin: 5px 0;
     font-size: 14px;
+    margin: 6px 0;
 }
 
-footer a {
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.footer-links a {
+    font-size: 14px;
     font-weight: 700;
 }
 
-/* ================= RESPONSIVE DESIGN ================= */
+/* RESPONSIVE DESIGN */
 
-@media(max-width: 1050px) {
-
-    header {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 15px;
-    }
-
-    nav {
-        justify-content: flex-start;
-        max-width: 100%;
-    }
-
-}
-
-@media(max-width: 600px) {
-
-    header {
-        padding: 18px;
-    }
-
-    .brand {
-        font-size: 26px;
-    }
-
-    nav {
-        gap: 5px;
-    }
-
-    nav a {
-        font-size: 13px;
-        padding: 6px 8px;
-    }
+@media(max-width: 800px) {
 
     main {
-        padding: 22px 16px 45px;
+        padding: 25px 18px 45px;
     }
 
     .hero {
-        padding: 25px;
+        flex-direction: column-reverse;
+        padding: 28px;
+        text-align: center;
     }
 
     .portrait {
-        float: none;
-        display: block;
-        width: 140px;
-        height: 175px;
-        margin: 0 auto 20px;
+        width: 150px;
+        height: 185px;
     }
 
-    h1 {
-        font-size: 36px;
-    }
-
-    h2 {
-        font-size: 25px;
+    .research-tags {
+        justify-content: center;
     }
 
     .designation {
         font-size: 18px;
     }
 
-    .grid {
-        gap: 16px;
+    nav {
+        justify-content: flex-start;
     }
 
+    nav a {
+        font-size: 13px;
+        padding: 9px 10px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .contact-preview {
+        padding: 25px;
+    }
 }
 
 </style>
@@ -391,108 +440,154 @@ footer a {
 
 <body>
 
-<!-- ================= HEADER ================= -->
+<!-- HEADER -->
 
 <header>
 
-    <a class="brand" href="index.html">
-        Gaurav Research Lab
-    </a>
+    <div class="brand-container">
 
-    <nav aria-label="Main navigation">
-
-        <a href="index.html" aria-current="page">
-            Home
+        <a class="brand" href="index.html">
+            Gaurav Research Lab
         </a>
 
-        <a href="about.html">
-            About Me
-        </a>
+        <div class="brand-subtitle">
+            RESEARCH · TECHNOLOGY · INNOVATION
+        </div>
 
-        <a href="research.html">
-            Research Interests
-        </a>
+    </div>
 
-        <a href="expertise.html">
-            Subject Expertise
-        </a>
+    <div class="nav-container">
 
-        <a href="projects.html">
-            Projects
-        </a>
+        <nav aria-label="Main navigation">
 
-        <a href="experience.html">
-            Professional Experience
-        </a>
+            <a class="active"
+               aria-current="page"
+               href="index.html">Home</a>
 
-        <a href="publications.html">
-            Publications
-        </a>
+            <a href="about.html">About Me</a>
 
-        <a href="goals.html">
-            Future Goals
-        </a>
+            <a href="research.html">
+                Research Interests &amp; Publications
+            </a>
 
-        <a href="index.html#gallery">
-            Gallery
-        </a>
+            <a href="expertise.html">
+                Subject Expertise
+            </a>
 
-        <a href="contact.html">
-            Contact Us
-        </a>
+            <a href="projects.html">Projects</a>
 
-    </nav>
+            <a href="experience.html">
+                Professional Experience
+            </a>
+
+            <a href="goals.html">Future Goals</a>
+
+            <a href="index.html#gallery">Gallery</a>
+
+            <a href="contact.html">Contact Us</a>
+
+        </nav>
+
+    </div>
 
 </header>
 
 <main>
 
-<!-- ================= PROFILE SECTION ================= -->
+<!-- PROFILE SECTION -->
 
 <section class="hero">
 
-    <img
-        class="portrait"
-        src="profile.jpg"
-        alt="Gaurav Kumar"
-        onerror="this.hidden=true"
-    >
+    <div class="hero-content">
 
-    <div class="tag">
-        Personal Academic &amp; Research Portfolio
+        <div class="tag">
+            Personal Academic &amp; Research Portfolio
+        </div>
+
+        <h1>Gaurav Kumar</h1>
+
+        <p class="designation">
+            Research Associate at IIT Delhi
+            <br>
+            M.Tech in Space Science and Engineering,
+            IIT Kanpur
+        </p>
+
+        <p class="introduction">
+            My research interests lie at the intersection
+            of Artificial Intelligence, Machine Learning,
+            Mathematics, Statistical Modeling and Scientific
+            Computing, with a focus on understanding complex
+            systems and developing computational solutions
+            to real-world problems.
+        </p>
+
+        <div class="research-tags">
+
+            <span class="research-tag">
+                Artificial Intelligence
+            </span>
+
+            <span class="research-tag">
+                Machine Learning
+            </span>
+
+            <span class="research-tag">
+                Deep Learning
+            </span>
+
+            <span class="research-tag">
+                Data Science
+            </span>
+
+            <span class="research-tag">
+                Natural Language Processing
+            </span>
+
+            <span class="research-tag">
+                Large Language Models
+            </span>
+
+            <span class="research-tag">
+                Bayesian Inference
+            </span>
+
+            <span class="research-tag">
+                Agent-Based Modeling
+            </span>
+
+            <span class="research-tag">
+                Scientific Computing
+            </span>
+
+            <span class="research-tag">
+                Space Science
+            </span>
+
+        </div>
+
+        <a class="button" href="research.html">
+            Explore My Research
+        </a>
+
+        <a class="button button-light" href="about.html">
+            About Me
+        </a>
+
+        <a class="button button-light" href="contact.html">
+            Get in Touch
+        </a>
+
     </div>
 
-    <h1>Gaurav Kumar</h1>
-
-    <p class="designation">
-        Research Associate at IIT Delhi
-        <br>
-        M.Tech, IIT Kanpur
-    </p>
-
-    <p class="research-fields">
-        Artificial Intelligence ·
-        Machine Learning ·
-        Statistical Modeling ·
-        Scientific Computing ·
-        Space Science
-    </p>
-
-    <a class="button" href="research.html">
-        Explore My Research
-    </a>
-
-    <a class="button button-light" href="about.html">
-        About Me
-    </a>
-
-    <a class="button button-light" href="contact.html">
-        Get in Touch
-    </a>
+    <img class="portrait"
+         src="profile.jpg"
+         alt="Gaurav Kumar"
+         onerror="this.style.display='none'">
 
 </section>
 
-<!-- ================= EXPLORE MY WORK ================= -->
+<!-- EXPLORE MY WORK -->
 
 <section id="explore">
 
@@ -501,171 +596,120 @@ footer a {
     <div class="grid">
 
         <article class="card">
-
-            <h3>
-                <a href="about.html">
-                    About Me
-                </a>
-            </h3>
-
-            <p>
-                Academic background, education,
-                personal biography and curriculum vitae.
-            </p>
-
+            <a class="card-link" href="about.html">
+                <div class="card-number">01</div>
+                <h3>About Me</h3>
+                <p>
+                    Academic background, education,
+                    personal biography and curriculum vitae.
+                </p>
+            </a>
         </article>
 
         <article class="card">
-
-            <h3>
-                <a href="research.html">
-                    Research Interests
-                </a>
-            </h3>
-
-            <p>
-                Artificial Intelligence, Machine Learning,
-                Statistical Modeling, Scientific Computing
-                and academic thesis research.
-            </p>
-
+            <a class="card-link" href="research.html">
+                <div class="card-number">02</div>
+                <h3>Research Interests &amp; Publications</h3>
+                <p>
+                    Research interests, academic thesis,
+                    scientific publications, research papers
+                    and scholarly contributions.
+                </p>
+            </a>
         </article>
 
         <article class="card">
-
-            <h3>
-                <a href="expertise.html">
-                    Subject Expertise
-                </a>
-            </h3>
-
-            <p>
-                Computer Science, Mathematics,
-                Statistics, Algorithms and
-                Computational Intelligence.
-            </p>
-
+            <a class="card-link" href="expertise.html">
+                <div class="card-number">03</div>
+                <h3>Subject Expertise</h3>
+                <p>
+                    Computer Science, Artificial Intelligence,
+                    Mathematics, Statistics, Algorithms
+                    and computational techniques.
+                </p>
+            </a>
         </article>
 
         <article class="card">
-
-            <h3>
-                <a href="projects.html">
-                    Projects
-                </a>
-            </h3>
-
-            <p>
-                Ongoing and completed research,
-                technical and computational projects.
-            </p>
-
+            <a class="card-link" href="projects.html">
+                <div class="card-number">04</div>
+                <h3>Projects</h3>
+                <p>
+                    Completed and ongoing academic,
+                    scientific, technical and research projects.
+                </p>
+            </a>
         </article>
 
         <article class="card">
-
-            <h3>
-                <a href="experience.html">
-                    Professional Experience
-                </a>
-            </h3>
-
-            <p>
-                Academic research, professional roles,
-                institutional experience and contributions.
-            </p>
-
+            <a class="card-link" href="experience.html">
+                <div class="card-number">05</div>
+                <h3>Professional Experience</h3>
+                <p>
+                    Professional roles, institutional experience,
+                    academic research and responsibilities.
+                </p>
+            </a>
         </article>
 
         <article class="card">
-
-            <h3>
-                <a href="publications.html">
-                    Publications
-                </a>
-            </h3>
-
-            <p>
-                Research papers, academic publications
-                and scientific contributions.
-            </p>
-
+            <a class="card-link" href="goals.html">
+                <div class="card-number">06</div>
+                <h3>Future Goals</h3>
+                <p>
+                    Doctoral research, human-centered AI,
+                    scientific innovation and long-term
+                    research aspirations.
+                </p>
+            </a>
         </article>
 
         <article class="card">
-
-            <h3>
-                <a href="goals.html">
-                    Future Goals
-                </a>
-            </h3>
-
-            <p>
-                Doctoral research, human-centered AI,
-                scientific innovation and long-term
-                research aspirations.
-            </p>
-
+            <a class="card-link" href="#gallery">
+                <div class="card-number">07</div>
+                <h3>Gallery</h3>
+                <p>
+                    Academic events, research activities,
+                    conferences and professional photographs.
+                </p>
+            </a>
         </article>
 
         <article class="card">
-
-            <h3>
-                <a href="#gallery">
-                    Gallery
-                </a>
-            </h3>
-
-            <p>
-                Research activities, academic conferences,
-                workshops and professional photographs.
-            </p>
-
-        </article>
-
-        <article class="card">
-
-            <h3>
-                <a href="contact.html">
-                    Contact Us
-                </a>
-            </h3>
-
-            <p>
-                Contact address, personal and professional
-                email addresses and social media profiles.
-            </p>
-
+            <a class="card-link" href="contact.html">
+                <div class="card-number">08</div>
+                <h3>Contact Us</h3>
+                <p>
+                    Contact address, personal and professional
+                    email addresses and social media profiles.
+                </p>
+            </a>
         </article>
 
     </div>
 
 </section>
 
-<!-- ================= GALLERY SECTION ================= -->
+<!-- GALLERY SECTION -->
 
 <section id="gallery">
 
     <h2>Gallery</h2>
 
     <p>
-        A collection of photographs from my academic,
-        research and professional journey.
+        A collection of photographs and memorable moments
+        from my academic, research and professional journey.
     </p>
 
     <div class="grid">
 
-        <!-- Research Activities -->
-
         <article class="card gallery-card">
 
-            <img
-                class="photo"
-                src="gallery/research.jpg"
-                alt="Research Activities"
-                loading="lazy"
-                onerror="this.hidden=true;this.style.display='none';this.nextElementSibling.style.display='grid'"
-            >
+            <img class="photo"
+                 src="gallery/research.jpg"
+                 alt="Research Activities"
+                 loading="lazy"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
 
             <div class="placeholder" style="display:none">
                 Research photographs coming soon
@@ -673,23 +717,17 @@ footer a {
 
             <h3>Research Activities</h3>
 
-            <p>
-                Research work and scientific activities.
-            </p>
+            <p>Research work and scientific activities.</p>
 
         </article>
 
-        <!-- Conferences and Workshops -->
-
         <article class="card gallery-card">
 
-            <img
-                class="photo"
-                src="gallery/conference.jpg"
-                alt="Conferences and Workshops"
-                loading="lazy"
-                onerror="this.hidden=true;this.style.display='none';this.nextElementSibling.style.display='grid'"
-            >
+            <img class="photo"
+                 src="gallery/conference.jpg"
+                 alt="Conferences and Workshops"
+                 loading="lazy"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
 
             <div class="placeholder" style="display:none">
                 Conference photographs coming soon
@@ -697,23 +735,17 @@ footer a {
 
             <h3>Conferences &amp; Workshops</h3>
 
-            <p>
-                Academic events, seminars and workshops.
-            </p>
+            <p>Academic events, seminars and workshops.</p>
 
         </article>
 
-        <!-- Professional Activities -->
-
         <article class="card gallery-card">
 
-            <img
-                class="photo"
-                src="gallery/professional.jpg"
-                alt="Professional Activities"
-                loading="lazy"
-                onerror="this.hidden=true;this.style.display='none';this.nextElementSibling.style.display='grid'"
-            >
+            <img class="photo"
+                 src="gallery/professional.jpg"
+                 alt="Professional Activities"
+                 loading="lazy"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
 
             <div class="placeholder" style="display:none">
                 Professional photographs coming soon
@@ -721,23 +753,17 @@ footer a {
 
             <h3>Professional Activities</h3>
 
-            <p>
-                Professional engagements and collaborations.
-            </p>
+            <p>Professional engagements and collaborations.</p>
 
         </article>
 
-        <!-- Academic Journey -->
-
         <article class="card gallery-card">
 
-            <img
-                class="photo"
-                src="gallery/academic.jpg"
-                alt="Academic Journey"
-                loading="lazy"
-                onerror="this.hidden=true;this.style.display='none';this.nextElementSibling.style.display='grid'"
-            >
+            <img class="photo"
+                 src="gallery/academic.jpg"
+                 alt="Academic Journey"
+                 loading="lazy"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
 
             <div class="placeholder" style="display:none">
                 Academic photographs coming soon
@@ -745,9 +771,7 @@ footer a {
 
             <h3>Academic Journey</h3>
 
-            <p>
-                Educational milestones and academic memories.
-            </p>
+            <p>Educational milestones and academic memories.</p>
 
         </article>
 
@@ -755,9 +779,27 @@ footer a {
 
 </section>
 
+<!-- CONTACT PREVIEW -->
+
+<section class="contact-preview">
+
+    <h2>Contact Us</h2>
+
+    <p>
+        Interested in research collaboration, academic
+        discussions, scientific projects or professional
+        opportunities? Feel free to get in touch.
+    </p>
+
+    <a class="button" href="contact.html">
+        Contact Information &amp; Social Media
+    </a>
+
+</section>
+
 </main>
 
-<!-- ================= FOOTER ================= -->
+<!-- FOOTER -->
 
 <footer>
 
@@ -770,18 +812,32 @@ footer a {
     </p>
 
     <p>
-        Artificial Intelligence |
-        Scientific Computing |
-        Statistical Modeling
+        Research · Technology · Innovation
     </p>
 
-    <p>
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+
         <a href="about.html">About Me</a>
-        &nbsp; | &nbsp;
-        <a href="research.html">Research</a>
-        &nbsp; | &nbsp;
+
+        <a href="research.html">
+            Research Interests &amp; Publications
+        </a>
+
+        <a href="expertise.html">Subject Expertise</a>
+
+        <a href="projects.html">Projects</a>
+
+        <a href="experience.html">Professional Experience</a>
+
+        <a href="goals.html">Future Goals</a>
+
+        <a href="index.html#gallery">Gallery</a>
+
         <a href="contact.html">Contact Us</a>
-    </p>
+
+    </div>
 
     <p>
         &copy; 2026 Gaurav Kumar. All Rights Reserved.
