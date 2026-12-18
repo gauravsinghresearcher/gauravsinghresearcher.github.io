@@ -8,16 +8,15 @@
 
 <style>
 
-/* GLOBAL DESIGN */
+/* ========== GLOBAL DESIGN ========== */
 
 :root {
     --primary: #1e293b;
-    --secondary: #f4c76b;
-    --accent: #fbbf24;
-    --background: #f8fafc;
-    --card: #e8edf3;
+    --secondary: #334155;
+    --gold: #f4c76b;
+    --accent: #b88624;
     --text: #171717;
-    --border: #cbd5e1;
+    --border: #849bb3;
 }
 
 * {
@@ -31,14 +30,16 @@ html {
 body {
     margin: 0;
     font-family: "Segoe UI", Arial, sans-serif;
-    background: var(--background);
+    background: linear-gradient(
+        135deg, #b8c8d9, #cbd5e1, #a5b8cc
+    );
     color: var(--text);
     font-size: 17px;
     line-height: 1.7;
 }
 
 a {
-    color: var(--text);
+    color: inherit;
     text-decoration: none;
 }
 
@@ -47,12 +48,13 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
-/* HEADER */
+/* ========== HEADER ========== */
 
 header {
-    background: var(--primary);
-    border-bottom: 3px solid var(--accent);
-    box-shadow: 0 4px 20px #1e293b20;
+    background: #1e293b;
+    color: #ffffff;
+    border-bottom: 3px solid #b88624;
+    box-shadow: 0 4px 20px #00000025;
 }
 
 .brand-container {
@@ -63,23 +65,23 @@ header {
     font-size: clamp(30px, 4vw, 45px);
     font-weight: 850;
     letter-spacing: -0.8px;
-    color: white;
+    color: #ffffff;
 }
 
 .brand-subtitle {
     font-size: 15px;
     font-weight: 650;
     letter-spacing: 2px;
-    color: var(--accent);
+    color: #f4c76b;
 }
 
-/* NAVIGATION BAR */
+/* ========== NAVIGATION BAR ========== */
 
 .nav-container {
     width: 100%;
     overflow-x: auto;
-    background: var(--secondary);
-    border-top: 1px solid #d4a64d;
+    background: #f4c76b;
+    border-top: 1px solid #b88624;
 }
 
 nav {
@@ -100,22 +102,25 @@ nav a {
     font-weight: 750;
     padding: 12px 13px;
     border-radius: 8px;
+    color: #171717;
     transition: 0.25s ease;
 }
 
 nav a:hover {
-    background: #fff3d4;
+    background: #1e293b;
+    color: #ffffff;
 }
 
 nav a.active {
-    background: #ffe4a3;
-    box-shadow: inset 0 -4px #b77912;
+    background: #334155;
+    color: #ffffff;
+    box-shadow: inset 0 -4px #b88624;
 }
 
-/* MAIN CONTENT */
+/* ========== MAIN CONTENT ========== */
 
 main {
-    max-width: 1400px;
+    max-width: 1450px;
     margin: auto;
     padding: 40px 30px 65px;
 }
@@ -125,17 +130,18 @@ section {
 }
 
 h1 {
-    font-size: clamp(38px, 5vw, 65px);
+    font-size: clamp(36px, 5vw, 55px);
     font-weight: 850;
     line-height: 1.15;
     margin: 15px 0;
-    color: var(--primary);
+    color: #1e293b;
 }
 
 h2 {
     font-size: 32px;
     font-weight: 800;
-    border-left: 5px solid #b77912;
+    color: #1e293b;
+    border-left: 5px solid #b88624;
     padding-left: 15px;
     margin-bottom: 25px;
 }
@@ -144,23 +150,23 @@ h3 {
     font-size: 22px;
     font-weight: 750;
     line-height: 1.4;
+    color: #172b40;
 }
 
-/* ABOUT ME SECTION */
+/* ========== ABOUT ME SECTION ========== */
 
 .hero {
     background: linear-gradient(
-        120deg, #ffffff, #f1f5f9, #e8edf3
+        120deg, #dce6ef, #c4d3e2, #b1c4d7
     );
-    border: 1px solid var(--border);
-    border-bottom: 5px solid #b77912;
-    border-radius: 22px;
-    padding: 45px;
-    box-shadow: 0 10px 35px #1e293b15;
+    border: 2px solid #849bb3;
+    border-bottom: 5px solid #d4a437;
+    border-radius: 18px;
+    padding: 40px;
+    box-shadow: 0 10px 30px #1e293b25;
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 35px;
+    align-items: flex-start;
+    gap: 40px;
 }
 
 .hero-content {
@@ -168,43 +174,101 @@ h3 {
     min-width: 0;
 }
 
+/* ========== LEFT SIDE PROFILE PHOTO ========== */
+
+.profile-container {
+    flex: 0 0 230px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.portrait {
+    display: block;
+    width: 210px;
+    height: 270px;
+    max-width: 100%;
+    object-fit: cover;
+    object-position: center top;
+    margin: auto;
+    border-radius: 12px;
+    border: 5px solid #64748b;
+    box-shadow: 0 10px 25px #1e293b30;
+}
+
+.profile-placeholder {
+    display: none;
+    width: 210px;
+    height: 270px;
+    max-width: 100%;
+    margin: auto;
+    place-items: center;
+    background: #b5c7d9;
+    border: 2px dashed #64748b;
+    border-radius: 12px;
+    padding: 15px;
+    color: #334155;
+    font-size: 15px;
+}
+
+.profile-name {
+    font-size: 23px;
+    font-weight: 800;
+    margin: 15px 0 5px;
+    color: #1e293b;
+}
+
+.profile-role {
+    font-size: 15px;
+    font-weight: 650;
+    color: #334155;
+}
+
+/* ========== RIGHT SIDE ABOUT ME ========== */
+
 .tag {
     display: inline-block;
-    background: var(--secondary);
-    border: 1px solid #d4a64d;
+    background: #334155;
+    color: #ffffff;
+    border: 1px solid #64748b;
     border-radius: 8px;
     padding: 8px 20px;
-    font-size: 24px;
+    font-size: 23px;
     font-weight: 800;
     letter-spacing: 1px;
 }
 
 .designation {
-    font-size: 21px;
+    font-size: 19px;
     font-weight: 700;
-    color: var(--primary);
+    color: #334155;
+    margin-bottom: 25px;
 }
 
 .introduction {
     font-size: 17px;
-    max-width: 850px;
+    line-height: 1.85;
+    color: #171717;
+    margin-bottom: 18px;
 }
 
-.portrait {
-    width: 200px;
-    height: 245px;
-    object-fit: cover;
-    border-radius: 18px;
-    border: 5px solid white;
-    box-shadow: 0 10px 30px #1e293b25;
+.research-philosophy {
+    background: #334155;
+    color: #ffffff;
+    border-left: 5px solid #f4c76b;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin: 25px 0;
+    font-size: 17px;
+    line-height: 1.8;
 }
 
-/* BUTTONS */
+/* ========== BUTTONS ========== */
 
 .button {
     display: inline-block;
-    background: var(--secondary);
-    border: 1px solid #d4a64d;
+    background: #334155;
+    color: #ffffff;
+    border: 1px solid #64748b;
     padding: 12px 22px;
     border-radius: 9px;
     font-size: 16px;
@@ -214,19 +278,22 @@ h3 {
 }
 
 .button:hover {
-    background: #e9b64f;
+    background: #1e293b;
+    color: #f4c76b;
     transform: translateY(-3px);
 }
 
 .button-light {
-    background: white;
+    background: #b9cbdc;
+    color: #1e293b;
 }
 
 .button-light:hover {
-    background: #fff3d4;
+    background: #334155;
+    color: #ffffff;
 }
 
-/* RESEARCH TOPICS */
+/* ========== RESEARCH TOPICS ========== */
 
 .research-tags {
     display: flex;
@@ -236,9 +303,10 @@ h3 {
 }
 
 .research-tag {
-    background: white;
+    background: #b9cbdc;
+    color: #172b40;
     padding: 7px 14px;
-    border: 1px solid var(--border);
+    border: 1px solid #829ab2;
     border-radius: 20px;
     font-size: 14px;
     font-weight: 650;
@@ -246,11 +314,11 @@ h3 {
 }
 
 .research-tag:hover {
-    background: #fff3d4;
-    border-color: #d4a64d;
+    background: #334155;
+    color: #ffffff;
 }
 
-/* PORTFOLIO CARDS */
+/* ========== PORTFOLIO CARDS ========== */
 
 .grid {
     display: grid;
@@ -260,28 +328,35 @@ h3 {
 }
 
 .card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-top: 5px solid #b77912;
-    border-radius: 15px;
+    background: linear-gradient(
+        145deg, #d5e0eb, #b9cadb
+    );
+    border: 2px solid #8da3b9;
+    border-top: 5px solid #b88624;
+    border-radius: 14px;
     padding: 25px;
-    box-shadow: 0 5px 20px #1e293b10;
-    transition: 0.25s ease;
+    box-shadow: 0 6px 18px #1e293b25;
+    transition: 0.3s ease;
 }
 
 .card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 30px #1e293b25;
-    border-color: #b77912;
+    background: linear-gradient(
+        145deg, #c6d7e8, #a7bed4
+    );
+    border-color: #64748b;
+    border-top-color: #d4a437;
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px #1e293b40;
 }
 
 .card h3 {
     margin: 5px 0 12px;
-    color: var(--primary);
+    color: #172b40;
 }
 
 .card p {
     font-size: 15px;
+    color: #334155;
     margin-bottom: 5px;
 }
 
@@ -291,17 +366,16 @@ h3 {
 }
 
 .card-number {
-    font-size: 16px;
+    font-size: 17px;
     font-weight: 800;
     letter-spacing: 2px;
-    color: #925d0a;
+    color: #475569;
 }
 
-/* GALLERY */
+/* ========== GALLERY ========== */
 
 .gallery-card {
     padding: 15px;
-    background: white;
 }
 
 .photo {
@@ -309,6 +383,7 @@ h3 {
     width: 100%;
     height: 220px;
     object-fit: cover;
+    border: 2px solid #849bb3;
     border-radius: 10px;
 }
 
@@ -317,13 +392,14 @@ h3 {
     display: grid;
     place-items: center;
     background: linear-gradient(
-        135deg, #e2e8f0, #f1f5f9, #ffffff
+        135deg, #b5c7d9, #94abc2
     );
-    border: 1px dashed #d4a64d;
+    border: 2px dashed #64748b;
     border-radius: 10px;
     text-align: center;
     padding: 20px;
     font-size: 14px;
+    color: #1e293b;
 }
 
 .gallery-card h3 {
@@ -334,56 +410,48 @@ h3 {
     margin: 5px 8px 10px;
 }
 
-/* CONTACT SECTION */
+/* ========== CONTACT SECTION ========== */
 
 .contact-preview {
-    background: var(--card);
-    border: 1px solid var(--border);
+    background: linear-gradient(
+        120deg, #c2d2e2, #aabfd4
+    );
+    border: 2px solid #849bb3;
     border-radius: 18px;
     padding: 40px;
-    box-shadow: 0 8px 25px #1e293b15;
+    box-shadow: 0 8px 25px #1e293b30;
 }
 
 .contact-preview h2 {
     margin-top: 0;
-    margin-bottom: 25px;
 }
 
 .contact-grid {
     display: grid;
     grid-template-columns:
-        repeat(auto-fit, minmax(min(100%, 250px), 1fr));
-    gap: 18px;
+        repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 20px;
 }
 
 .contact-item {
-    background: white;
-    padding: 22px;
+    background: #cbd8e5;
+    border: 1px solid #849bb3;
     border-radius: 12px;
-    border: 1px solid var(--border);
-    border-top: 4px solid #b77912;
+    padding: 22px;
     overflow-wrap: anywhere;
 }
 
 .contact-item h3 {
-    margin: 0 0 12px;
-    color: var(--primary);
-    font-size: 19px;
+    margin-top: 0;
+    margin-bottom: 10px;
 }
 
-.contact-item address {
-    font-style: normal;
-    font-size: 15px;
-    line-height: 1.8;
-}
-
-.contact-item a {
-    font-size: 15px;
-    color: var(--primary);
+.contact-item p {
+    margin: 5px 0;
+    font-size: 16px;
 }
 
 .contact-item a:hover {
-    color: #925d0a;
     text-decoration: underline;
 }
 
@@ -395,27 +463,25 @@ h3 {
 
 .social-links a {
     display: inline-block;
-    background: #f1f5f9;
-    border: 1px solid var(--border);
+    background: #334155;
+    color: #ffffff;
     padding: 7px 12px;
-    border-radius: 7px;
+    border-radius: 6px;
     font-size: 14px;
     font-weight: 650;
-    transition: 0.25s ease;
 }
 
 .social-links a:hover {
-    background: var(--secondary);
-    color: var(--text);
-    text-decoration: none;
+    background: #1e293b;
+    color: #f4c76b;
 }
 
-/* FOOTER */
+/* ========== FOOTER ========== */
 
 footer {
-    background: var(--primary);
-    border-top: 3px solid var(--accent);
-    color: white;
+    background: #1e293b;
+    color: #ffffff;
+    border-top: 4px solid #b88624;
     padding: 35px 20px;
     text-align: center;
 }
@@ -423,13 +489,12 @@ footer {
 .footer-brand {
     font-size: 25px;
     font-weight: 800;
-    color: var(--accent);
+    color: #f4c76b;
 }
 
 footer p {
     font-size: 15px;
     margin: 6px 0;
-    color: white;
 }
 
 .footer-links {
@@ -443,48 +508,54 @@ footer p {
 .footer-links a {
     font-size: 15px;
     font-weight: 700;
-    color: white;
+    color: #ffffff;
 }
 
 .footer-links a:hover {
-    color: var(--accent);
+    color: #f4c76b;
     text-decoration: underline;
 }
 
-/* MOBILE RESPONSIVE DESIGN */
+/* ========== MOBILE RESPONSIVE DESIGN ========== */
 
-@media (max-width: 800px) {
+@media(max-width: 800px) {
 
     main {
         padding: 25px 18px 45px;
     }
 
-    .brand-container {
-        padding: 22px 18px;
-    }
-
-    .brand-subtitle {
-        font-size: 11px;
-        letter-spacing: 1.5px;
-    }
-
     .hero {
-        flex-direction: column-reverse;
-        padding: 28px;
-        text-align: center;
+        flex-direction: column;
+        align-items: center;
+        padding: 25px;
+        gap: 25px;
     }
 
-    .portrait {
-        width: 150px;
-        height: 185px;
+    .profile-container {
+        flex: auto;
+        width: 100%;
     }
 
-    .research-tags {
-        justify-content: center;
+    .hero-content {
+        width: 100%;
+    }
+
+    .portrait,
+    .profile-placeholder {
+        width: 160px;
+        height: 205px;
     }
 
     .designation {
-        font-size: 18px;
+        font-size: 17px;
+    }
+
+    .introduction {
+        font-size: 16px;
+    }
+
+    nav {
+        justify-content: flex-start;
     }
 
     nav a {
@@ -499,14 +570,6 @@ footer p {
     .contact-preview {
         padding: 25px;
     }
-
-    .contact-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .tag {
-        font-size: 20px;
-    }
 }
 
 </style>
@@ -514,7 +577,7 @@ footer p {
 
 <body>
 
-<!-- HEADER -->
+<!-- ========== HEADER ========== -->
 
 <header>
 
@@ -534,7 +597,8 @@ footer p {
 
         <nav aria-label="Main navigation">
 
-            <a class="active" aria-current="page"
+            <a class="active"
+               aria-current="page"
                href="index.html">
                 Home
             </a>
@@ -575,9 +639,38 @@ footer p {
 
 <main>
 
-<!-- ABOUT ME SECTION -->
+<!-- ========== ABOUT ME SECTION ========== -->
 
 <section class="hero" id="about-me">
+
+    <!-- LEFT SIDE PASSPORT SIZE PHOTO -->
+
+    <div class="profile-container">
+
+        <img class="portrait"
+             src="profile.jpg"
+             alt="Gaurav Kumar"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+
+        <div class="profile-placeholder">
+            Professional Profile Photograph
+        </div>
+
+        <div class="profile-name">
+            Gaurav Kumar
+        </div>
+
+        <div class="profile-role">
+            Research Associate
+            <br>
+            IIT Delhi
+            <br><br>
+            M.Tech, IIT Kanpur
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE ABOUT ME CONTENT -->
 
     <div class="hero-content">
 
@@ -595,15 +688,34 @@ footer p {
         </p>
 
         <p class="introduction">
-            My research interests lie at the intersection
-            of Artificial Intelligence, Machine Learning,
-            Mathematics, Statistical Modeling and Scientific
-            Computing, with a focus on understanding complex
-            systems and developing computational solutions
-            to real-world problems.
+            I am Gaurav Kumar, a researcher with a strong interest in Computer Science, Artificial Intelligence, Machine Learning, Statistical Modeling, and Computational Science.
         </p>
 
-        <!-- ADD MORE ABOUT ME TEXT HERE -->
+        <p class="introduction">
+            I completed my schooling at Jawahar Navodaya Vidyalaya (JNV), Muzaffarpur, Bihar, in 2014, followed by a B.Tech/B.E. in Computer Science and Engineering from LNCT, Bhopal, affiliated with Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), in 2018. I completed my M.Tech in Space Science and Engineering from IIT Kanpur in 2026.
+        </p>
+
+        <p class="introduction">
+            Currently, I am working as a Research Associate at IIT Delhi. My academic and professional background encompasses Artificial Intelligence, Machine Learning, Deep Learning, Data Science, Natural Language Processing, Large Language Models, Bayesian Inference, Agent-Based Modeling, and Algorithms.
+        </p>
+
+        <p class="introduction">
+            I have always been fascinated by data, irrespective of its nature, source, or domain. I enjoy exploring hidden patterns, understanding complex systems, and solving real-world problems through mathematics, statistics, and computational intelligence.
+        </p>
+
+        <p class="introduction">
+            My long-term research vision is to develop human-centered intelligent AI agents that can learn human behavioral, emotional, and sleep patterns, identify early signs of stress, estimate its severity, anticipate potential distress, and provide personalized support, particularly to young individuals facing career uncertainty, work pressure, and psychological challenges.
+        </p>
+
+        <div class="research-philosophy">
+
+            <strong>
+                I believe the true potential of Artificial Intelligence lies not merely in automating human work, but in understanding human challenges and developing innovative solutions that improve human life.
+            </strong>
+
+        </div>
+
+        <!-- RESEARCH INTEREST TAGS -->
 
         <div class="research-tags">
 
@@ -659,14 +771,9 @@ footer p {
 
     </div>
 
-    <img class="portrait"
-         src="profile.jpg"
-         alt="Gaurav Kumar"
-         onerror="this.style.display='none'">
-
 </section>
 
-<!-- EXPLORE MY PORTFOLIO -->
+<!-- ========== EXPLORE MY PORTFOLIO ========== -->
 
 <section id="explore">
 
@@ -802,7 +909,7 @@ footer p {
 
 </section>
 
-<!-- GALLERY SECTION -->
+<!-- ========== GALLERY SECTION ========== -->
 
 <section id="gallery">
 
@@ -899,7 +1006,7 @@ footer p {
 
 </section>
 
-<!-- CONTACT US SECTION -->
+<!-- ========== CONTACT US SECTION ========== -->
 
 <section class="contact-preview" id="contact">
 
@@ -907,53 +1014,53 @@ footer p {
 
     <div class="contact-grid">
 
-        <!-- REPLACE WITH ACTUAL ADDRESS -->
+        <!-- REPLACE WITH YOUR ADDRESS -->
 
         <div class="contact-item">
 
-            <h3>Address</h3>
+            <h3>Contact Address</h3>
 
-            <address>
-                Department / Institution
-                <br>
-                Street / Campus Address
-                <br>
-                City, State, PIN Code
-                <br>
-                India
-            </address>
+            <p>Gaurav Kumar</p>
+            <p>Research Associate</p>
+            <p>Department / Office Address</p>
+            <p>New Delhi, India</p>
+            <p>PIN Code: XXXXXX</p>
 
         </div>
 
-        <!-- PROFESSIONAL EMAIL -->
+        <!-- REPLACE WITH PROFESSIONAL EMAIL -->
 
         <div class="contact-item">
 
             <h3>Professional Email</h3>
 
-            <a href="mailto:professional@example.com">
-                professional@example.com
-            </a>
+            <p>
+                <a href="mailto:professional@example.com">
+                    professional@example.com
+                </a>
+            </p>
 
         </div>
 
-        <!-- PERSONAL EMAIL -->
+        <!-- REPLACE WITH PERSONAL EMAIL -->
 
         <div class="contact-item">
 
             <h3>Personal Email</h3>
 
-            <a href="mailto:personal@example.com">
-                personal@example.com
-            </a>
+            <p>
+                <a href="mailto:personal@example.com">
+                    personal@example.com
+                </a>
+            </p>
 
         </div>
 
-        <!-- SOCIAL MEDIA LINKS -->
+        <!-- REPLACE WITH ACTUAL SOCIAL MEDIA LINKS -->
 
         <div class="contact-item">
 
-            <h3>Social Media</h3>
+            <h3>Social Media &amp; Research Profiles</h3>
 
             <div class="social-links">
 
@@ -969,7 +1076,7 @@ footer p {
                     GitHub
                 </a>
 
-                <a href="https://example.com/google-scholar"
+                <a href="https://example.com/scholar"
                    target="_blank"
                    rel="noopener noreferrer">
                     Google Scholar
@@ -991,7 +1098,7 @@ footer p {
 
 </main>
 
-<!-- FOOTER -->
+<!-- ========== FOOTER ========== -->
 
 <footer>
 
