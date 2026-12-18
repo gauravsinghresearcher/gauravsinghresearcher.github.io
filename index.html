@@ -1,30 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Home | The Computational Mind</title>
-
-<!-- SOCIAL MEDIA ICONS -->
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<title>Home | Gaurav Research Lab</title>
 
 <style>
 
-/* =========================================
-   01. GLOBAL DESIGN
-========================================= */
+/* GLOBAL DESIGN */
 
 :root {
-    --primary: #1e293b;
-    --secondary: #FF5722;
-    --gold: #f4c76b;
-    --accent: #b88624;
+    --primary: #171717;
+    --secondary: #b94c7c;
     --text: #171717;
-    --border: #849bb3;
+    --border: #e4b2c8;
 }
 
 * {
@@ -38,203 +27,145 @@ html {
 body {
     margin: 0;
     font-family: "Segoe UI", Arial, sans-serif;
+
     background: linear-gradient(
-        135deg, #b8c8d9, #cbd5e1, #a5b8cc
+        135deg,
+        #E8BC91 0%,
+        #DDA0BE 55%,
+        #A4BEDD 100%
     );
-    color: var(--text);
-    font-size: 16px;
+
+    background-attachment: fixed;
+    color: #171717;
+    font-size: 17px;
     line-height: 1.7;
 }
 
 a {
-    color: inherit;
+    color: #171717;
     text-decoration: none;
 }
 
 a:focus-visible {
-    outline: 3px solid #b88624;
+    outline: 3px solid #b94c7c;
     outline-offset: 4px;
 }
 
-/* =========================================
-   02. HEADER DESIGN
-========================================= */
+/* HEADER */
 
 header {
     background: linear-gradient(
-        110deg, #172234, #1e293b, #334155
+        110deg, #df8db7, #edb0ce, #f5c6dd
     );
-    color: white;
-    border-bottom: 3px solid #b88624;
-    box-shadow: 0 4px 20px #00000025;
+    border-bottom: 3px solid #bd5688;
+    box-shadow: 0 4px 20px #74334f20;
 }
 
 .brand-container {
-    max-width: 1600px;
-    margin: auto;
-    padding: 15px 4%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 25px;
-}
-
-.brand-content {
-    flex: 1;
+    padding: 25px 4% 18px;
 }
 
 .brand {
-    font-size: clamp(30px, 4vw, 48px);
+    font-size: clamp(30px, 4vw, 45px);
     font-weight: 850;
     letter-spacing: -0.8px;
-    color: white;
 }
 
 .brand-subtitle {
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 650;
     letter-spacing: 2px;
-    color: #f4c76b;
-    margin-top: 5px;
 }
 
-/* =========================================
-   03. AI BRAIN CIRCULAR FLOW
-========================================= */
-
-.ai-visual {
-    width: 370px;
-    max-width: 100%;
-    flex-shrink: 0;
-}
-
-.ai-visual svg {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-.orbit {
-    transform-origin: 180px 110px;
-    animation: rotateOrbit 25s linear infinite;
-}
-
-.brain-node {
-    animation: nodePulse 2.5s ease-in-out infinite;
-}
-
-@keyframes rotateOrbit {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
-}
-
-@keyframes nodePulse {
-    0%, 100% {
-        opacity: 0.5;
-    }
-    50% {
-        opacity: 1;
-    }
-}
-
-/* =========================================
-   04. NAVIGATION BAR
-========================================= */
+/* NAVIGATION BAR */
 
 .nav-container {
     width: 100%;
-    background: #f4c76b;
-    border-top: 1px solid #b88624;
+    overflow-x: auto;
+    background: linear-gradient(
+        90deg, #df8db7, #efb5d1, #df8db7
+    );
+    border-top: 1px solid #cc79a0;
 }
 
 nav {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: center;
     justify-content: flex-end;
-    gap: 4px;
-    width: 100%;
-    padding: 10px 3%;
+    gap: 5px;
+    width: max-content;
+    min-width: 100%;
+    padding: 12px 2%;
 }
 
 nav a {
     white-space: nowrap;
-    font-size: 16px;
+    flex-shrink: 0;
+    font-size: 17px;
     font-weight: 750;
-    padding: 10px 12px;
-    border-radius: 7px;
-    color: #171717;
+    padding: 12px 13px;
+    border-radius: 8px;
     transition: 0.25s ease;
 }
 
 nav a:hover {
-    background: #1e293b;
-    color: white;
+    background: #fce2ef;
 }
 
 nav a.active {
-    background: #334155;
-    color: white;
-    box-shadow: inset 0 -4px #b88624;
+    background: #f9d5e7;
+    box-shadow: inset 0 -4px #b94c7c;
 }
 
-/* =========================================
-   05. MAIN CONTENT
-========================================= */
+/* MAIN CONTENT */
 
 main {
-    max-width: 1450px;
+    max-width: 1400px;
     margin: auto;
-    padding: 35px 30px 55px;
+    padding: 40px 30px 65px;
 }
 
 section {
-    margin-bottom: 40px;
+    margin-bottom: 45px;
 }
 
 h1 {
-    font-size: clamp(32px, 4vw, 46px);
+    font-size: clamp(38px, 5vw, 65px);
     font-weight: 850;
     line-height: 1.15;
-    margin: 12px 0;
-    color: #1e293b;
+    margin: 15px 0;
 }
 
 h2 {
-    font-size: 30px;
+    font-size: 32px;
     font-weight: 800;
-    color: #1e293b;
-    border-left: 5px solid #b88624;
+    border-left: 5px solid #bd5688;
     padding-left: 15px;
-    margin-bottom: 22px;
+    margin-bottom: 25px;
 }
 
 h3 {
-    font-size: 21px;
+    font-size: 22px;
     font-weight: 750;
     line-height: 1.4;
-    color: #172b40;
 }
 
-/* =========================================
-   06. ABOUT ME
-========================================= */
+/* ABOUT ME SECTION */
 
 .hero {
     background: linear-gradient(
-        120deg, #dce6ef, #c4d3e2, #b1c4d7
+        120deg, #fff0f6, #f9dce9,
+        #f4c5dc, #edb0ce
     );
-    border: 2px solid #849bb3;
-    border-bottom: 5px solid #d4a437;
-    border-radius: 18px;
-    padding: 30px;
-    box-shadow: 0 10px 30px #1e293b25;
+    border: 1px solid var(--border);
+    border-bottom: 5px solid #bd5688;
+    border-radius: 22px;
+    padding: 45px;
+    box-shadow: 0 10px 35px #74334f15;
     display: flex;
-    align-items: flex-start;
+    align-items: center;
+    justify-content: space-between;
     gap: 35px;
 }
 
@@ -243,167 +174,205 @@ h3 {
     min-width: 0;
 }
 
-.profile-container {
-    flex: 0 0 220px;
-    text-align: center;
-    padding-top: 8px;
-}
-
-.portrait {
-    display: block;
-    width: 200px;
-    height: 255px;
-    max-width: 100%;
-    object-fit: cover;
-    object-position: center top;
-    margin: auto;
-    border-radius: 12px;
-    border: 5px solid #64748b;
-    box-shadow: 0 10px 25px #1e293b30;
-}
-
-.profile-placeholder {
-    display: none;
-    width: 200px;
-    height: 255px;
-    max-width: 100%;
-    margin: auto;
-    place-items: center;
-    background: #b5c7d9;
-    border: 2px dashed #64748b;
-    border-radius: 12px;
-    padding: 15px;
-    color: #334155;
-}
-
-.profile-name {
-    font-size: 22px;
-    font-weight: 800;
-    margin: 12px 0 4px;
-    color: #1e293b;
-}
-
-.profile-role {
-    font-size: 14px;
-    font-weight: 650;
-    color: #334155;
-    line-height: 1.6;
-}
-
 .tag {
     display: inline-block;
-    background: #334155;
-    color: white;
-    border: 1px solid #64748b;
-    border-radius: 7px;
-    padding: 5px 17px;
-    font-size: 21px;
+    background: #e9a3c5;
+    border: 1px solid #d48aad;
+    border-radius: 8px;
+    padding: 8px 20px;
+    font-size: 24px;
     font-weight: 800;
+    letter-spacing: 1px;
 }
 
 .designation {
-    font-size: 18px;
+    font-size: 21px;
     font-weight: 700;
-    color: #334155;
-    margin: 10px 0 15px;
 }
 
 .introduction {
-    font-size: 15.5px;
-    line-height: 1.7;
-    color: #171717;
-    margin: 10px 0;
-    text-align: justify;
+    font-size: 17px;
+    max-width: 850px;
 }
 
-.research-philosophy {
-    background: #334155;
-    color: white;
-    border-left: 5px solid #f4c76b;
-    border-radius: 7px;
-    padding: 13px 18px;
-    margin: 17px 0;
-    font-size: 15px;
-    line-height: 1.65;
+.portrait {
+    width: 200px;
+    height: 245px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 5px solid white;
+    box-shadow: 0 10px 30px #74334f25;
 }
 
-/* =========================================
-   07. BUTTONS AND CV DOWNLOAD
-========================================= */
+/* AI BRAIN VISUALIZATION */
+
+.hero-visual {
+    width: 350px;
+    max-width: 100%;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.ai-frame {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #9b609d;
+    border-radius: 22px;
+    background: linear-gradient(
+        145deg,
+        #d6a9d5,
+        #b5b9df,
+        #a0c6df
+    );
+    box-shadow: 0 10px 30px #633b7330;
+    text-align: center;
+}
+
+.ai-title {
+    font-size: 21px;
+    font-weight: 850;
+    color: #35224f;
+    letter-spacing: 1px;
+}
+
+.ai-subtitle {
+    font-size: 13px;
+    font-weight: 650;
+    color: #49365c;
+}
+
+.ai-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
+
+.ai-orbit {
+    fill: none;
+    stroke: #7546a5;
+    stroke-width: 2.5;
+    stroke-dasharray: 8 7;
+    animation: signal-flow 5s linear infinite;
+}
+
+.brain-outline {
+    fill: #7954b8;
+    fill-opacity: 0.18;
+    stroke: #58378e;
+    stroke-width: 3;
+    stroke-linejoin: round;
+}
+
+.neural-line {
+    fill: none;
+    stroke: #6841a5;
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+
+.neural-node {
+    fill: #ffffff;
+    stroke: #7546a5;
+    stroke-width: 2;
+    animation: node-pulse 2s ease-in-out infinite;
+}
+
+.ai-step {
+    fill: #f4e4f6;
+    stroke: #7546a5;
+    stroke-width: 1.5;
+}
+
+.ai-label {
+    fill: #35224f;
+    font-size: 11px;
+    font-weight: 750;
+    text-anchor: middle;
+    dominant-baseline: middle;
+}
+
+.ai-caption {
+    font-size: 12px;
+    font-weight: 650;
+    color: #49365c;
+    line-height: 1.5;
+}
+
+@keyframes signal-flow {
+    to {
+        stroke-dashoffset: -150;
+    }
+}
+
+@keyframes node-pulse {
+    0%, 100% {
+        opacity: 0.65;
+    }
+    50% {
+        opacity: 1;
+        fill: #f7d67e;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ai-orbit,
+    .neural-node {
+        animation: none;
+    }
+}
+
+/* BUTTONS */
 
 .button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    background: #334155;
-    color: white;
-    border: 1px solid #64748b;
-    padding: 10px 18px;
-    border-radius: 8px;
-    font-size: 15px;
+    display: inline-block;
+    background: linear-gradient(
+        120deg, #df8db7, #edb0ce
+    );
+    border: 1px solid #c8759d;
+    padding: 12px 22px;
+    border-radius: 9px;
+    font-size: 16px;
     font-weight: 700;
-    margin: 6px 6px 0 0;
+    margin: 8px 8px 0 0;
     transition: 0.25s ease;
 }
 
 .button:hover {
-    background: #1e293b;
-    color: #f4c76b;
+    background: #d77ba8;
     transform: translateY(-3px);
 }
 
 .button-light {
-    background: #b9cbdc;
-    color: #1e293b;
+    background: #fce6f0;
 }
 
 .button-light:hover {
-    background: #334155;
-    color: white;
+    background: #f2bdd6;
 }
 
-.cv-button {
-    background: #f4c76b;
-    color: #1e293b;
-    border: 2px solid #b88624;
-}
-
-.cv-button:hover {
-    background: #1e293b;
-    color: #f4c76b;
-}
-
-/* =========================================
-   08. RESEARCH INTEREST TAGS
-========================================= */
+/* RESEARCH TOPICS */
 
 .research-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 7px;
-    margin: 15px 0;
+    gap: 10px;
+    margin: 22px 0;
 }
 
 .research-tag {
-    background: #b9cbdc;
-    color: #172b40;
-    padding: 5px 11px;
-    border: 1px solid #829ab2;
+    background: #fff2f8;
+    padding: 7px 14px;
+    border: 1px solid #dba1bc;
     border-radius: 20px;
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 650;
-    transition: 0.25s ease;
 }
 
-.research-tag:hover {
-    background: #334155;
-    color: white;
-}
-
-/* =========================================
-   09. PORTFOLIO CARDS
-========================================= */
+/* PORTFOLIO CARDS */
 
 .grid {
     display: grid;
@@ -413,23 +382,18 @@ h3 {
 }
 
 .card {
-    background: linear-gradient(
-        145deg, #d5e0eb, #b9cadb
-    );
-    border: 2px solid #8da3b9;
-    border-top: 5px solid #b88624;
-    border-radius: 14px;
+    background: #fff0f6;
+    border: 1px solid var(--border);
+    border-top: 5px solid #bd5688;
+    border-radius: 15px;
     padding: 25px;
-    box-shadow: 0 6px 18px #1e293b25;
-    transition: 0.3s ease;
+    box-shadow: 0 5px 20px #74334f10;
+    transition: 0.25s ease;
 }
 
 .card:hover {
-    background: linear-gradient(
-        145deg, #c6d7e8, #a7bed4
-    );
-    transform: translateY(-6px);
-    box-shadow: 0 15px 30px #1e293b40;
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px #74334f25;
 }
 
 .card h3 {
@@ -438,7 +402,6 @@ h3 {
 
 .card p {
     font-size: 15px;
-    color: #334155;
     margin-bottom: 5px;
 }
 
@@ -448,24 +411,67 @@ h3 {
 }
 
 .card-number {
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 800;
     letter-spacing: 2px;
-    color: #475569;
 }
 
-.card-icon {
-    float: right;
-    font-size: 25px;
-    color: #334155;
+/* DIFFERENT CARD COLORS */
+
+#explore .card:nth-child(1) {
+    background: linear-gradient(
+        135deg, #fce1ee, #efb6d1
+    );
+    border-color: #cc78a1;
 }
 
-/* =========================================
-   10. GALLERY
-========================================= */
+#explore .card:nth-child(2) {
+    background: linear-gradient(
+        135deg, #f2e9fc, #e1cef5
+    );
+    border-color: #aa88cf;
+}
+
+#explore .card:nth-child(3) {
+    background: linear-gradient(
+        135deg, #e5f6e9, #c6e8d0
+    );
+    border-color: #78b78d;
+}
+
+#explore .card:nth-child(4) {
+    background: linear-gradient(
+        135deg, #fff0e3, #fbd4b9
+    );
+    border-color: #dba079;
+}
+
+#explore .card:nth-child(5) {
+    background: linear-gradient(
+        135deg, #fff7dc, #f4e2a9
+    );
+    border-color: #c5a550;
+}
+
+#explore .card:nth-child(6) {
+    background: linear-gradient(
+        135deg, #f2e8f7, #dfc5eb
+    );
+    border-color: #b18bc5;
+}
+
+#explore .card:nth-child(7) {
+    background: linear-gradient(
+        135deg, #f8d4e3, #e9a1bd
+    );
+    border-color: #c57498;
+}
+
+/* GALLERY */
 
 .gallery-card {
     padding: 15px;
+    background: #fff0f6;
 }
 
 .photo {
@@ -473,7 +479,6 @@ h3 {
     width: 100%;
     height: 220px;
     object-fit: cover;
-    border: 2px solid #849bb3;
     border-radius: 10px;
 }
 
@@ -482,14 +487,13 @@ h3 {
     display: grid;
     place-items: center;
     background: linear-gradient(
-        135deg, #b5c7d9, #94abc2
+        135deg, #f3c4da, #f9dce9, #fff0f6
     );
-    border: 2px dashed #64748b;
+    border: 1px dashed #c8759d;
     border-radius: 10px;
     text-align: center;
     padding: 20px;
     font-size: 14px;
-    color: #1e293b;
 }
 
 .gallery-card h3 {
@@ -500,151 +504,49 @@ h3 {
     margin: 5px 8px 10px;
 }
 
-/* =========================================
-   11. CONTACT US
-========================================= */
+/* CONTACT US */
 
 .contact-preview {
     background: linear-gradient(
-        120deg, #c2d2e2, #aabfd4
+        120deg, #e5a0c2, #efb7d2, #f6cde1
     );
-    border: 2px solid #849bb3;
+    border: 1px solid #ce80a5;
     border-radius: 18px;
-    padding: 30px;
-    box-shadow: 0 8px 25px #1e293b30;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 8px 25px #74334f15;
 }
 
 .contact-preview h2 {
+    border: none;
+    padding: 0;
     margin-top: 0;
+    margin-bottom: 10px;
 }
 
-.contact-information {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-    background: #d5e0eb;
-    border: 1px solid #849bb3;
-    border-radius: 12px;
-    padding: 25px;
+.contact-preview p {
+    max-width: 750px;
+    margin: 10px auto 20px;
 }
 
-.contact-address h3,
-.contact-details h3 {
-    margin: 0 0 15px;
-}
-
-.contact-address p {
-    margin: 4px 0;
-}
-
-.contact-details p {
-    margin: 10px 0;
-    overflow-wrap: anywhere;
-}
-
-.contact-details i,
-.contact-address i {
-    color: #334155;
-    width: 23px;
-}
-
-.contact-details a:hover {
-    color: #175c9e;
-    text-decoration: underline;
-}
-
-/* =========================================
-   12. SOCIAL MEDIA ICONS
-========================================= */
-
-.social-section {
-    margin-top: 25px;
-    padding-top: 20px;
-    border-top: 1px solid #849bb3;
-}
-
-.social-section h3 {
-    margin-top: 0;
-}
-
-.social-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.social-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 10px 15px;
-    color: white;
-    border-radius: 8px;
-    font-size: 14px;
-    font-weight: 650;
-    transition: 0.25s ease;
-}
-
-.social-link i {
-    font-size: 21px;
-}
-
-.social-link:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 6px 15px #1e293b40;
-    filter: brightness(1.12);
-}
-
-.linkedin {
-    background: #0077b5;
-}
-
-.instagram {
-    background: linear-gradient(
-        135deg, #833ab4, #fd1d1d, #fcb045
-    );
-}
-
-.facebook {
-    background: #1877f2;
-}
-
-.scholar {
-    background: #4285f4;
-}
-
-.github {
-    background: #24292e;
-}
-
-.youtube {
-    background: #ff0000;
-}
-
-.researchgate {
-    background: #087f70;
-}
-
-/* =========================================
-   13. FOOTER
-========================================= */
+/* FOOTER */
 
 footer {
-    background: #1e293b;
-    color: white;
-    border-top: 4px solid #b88624;
-    padding: 30px 20px;
+    background: linear-gradient(
+        120deg, #d784ad, #e5a0c2, #edb3cf
+    );
+    border-top: 3px solid #bd5688;
+    padding: 35px 20px;
     text-align: center;
 }
 
 .footer-brand {
     font-size: 25px;
     font-weight: 800;
-    color: #f4c76b;
 }
 
 footer p {
-    font-size: 14px;
+    font-size: 15px;
     margin: 6px 0;
 }
 
@@ -657,109 +559,61 @@ footer p {
 }
 
 .footer-links a {
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 700;
-    color: white;
 }
 
 .footer-links a:hover {
-    color: #f4c76b;
     text-decoration: underline;
 }
 
-/* =========================================
-   14. MOBILE RESPONSIVE DESIGN
-========================================= */
+/* MOBILE RESPONSIVE DESIGN */
 
 @media(max-width: 800px) {
-
-    .brand-container {
-        flex-direction: column;
-        text-align: center;
-        gap: 5px;
-        padding: 20px 15px;
-    }
-
-    .ai-visual {
-        width: 300px;
-    }
-
-    nav {
-        justify-content: flex-end;
-        padding: 8px 10px;
-    }
-
-    nav a {
-        font-size: 13px;
-        padding: 8px 10px;
-    }
 
     main {
         padding: 25px 18px 45px;
     }
 
     .hero {
-        flex-direction: column;
-        align-items: center;
-        padding: 22px;
-        gap: 20px;
+        flex-direction: column-reverse;
+        padding: 28px;
+        text-align: center;
     }
 
-    .profile-container {
-        flex: auto;
-        width: 100%;
+    .hero-visual {
+        width: 320px;
+        max-width: 100%;
     }
 
-    .hero-content {
-        width: 100%;
+    .portrait {
+        width: 150px;
+        height: 185px;
     }
 
-    .portrait,
-    .profile-placeholder {
-        width: 155px;
-        height: 200px;
+    .research-tags {
+        justify-content: center;
     }
 
     .designation {
-        font-size: 16px;
+        font-size: 18px;
     }
 
-    .introduction {
+    nav {
+        justify-content: flex-start;
+    }
+
+    nav a {
         font-size: 15px;
-        text-align: left;
+        padding: 10px 12px;
     }
 
     h2 {
-        font-size: 25px;
+        font-size: 26px;
     }
 
     .contact-preview {
-        padding: 20px;
-    }
-
-    .contact-information {
-        grid-template-columns: 1fr;
-        padding: 18px;
-        gap: 20px;
-    }
-
-    .social-link {
-        font-size: 13px;
-        padding: 9px 12px;
-    }
-}
-
-@media(prefers-reduced-motion: reduce) {
-
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        animation: none !important;
-        transition: none !important;
+        padding: 25px;
     }
 }
 
@@ -768,206 +622,21 @@ footer p {
 
 <body>
 
-<!-- =====================================
-     HEADER
-====================================== -->
+<!-- HEADER -->
 
 <header>
 
     <div class="brand-container">
 
-        <div class="brand-content">
+        <a class="brand" href="index.html">
+            Gaurav Research Lab
+        </a>
 
-            <a class="brand" href="index.html">
-                The Computational Mind
-            </a>
-
-            <div class="brand-subtitle">
-                PERSONAL ACADEMIC &amp; RESEARCH PORTFOLIO
-            </div>
-
-        </div>
-
-        <!-- AI BRAIN GRAPHIC -->
-
-        <div class="ai-visual">
-
-            <svg viewBox="0 0 360 225"
-                 xmlns="http://www.w3.org/2000/svg"
-                 role="img"
-                 aria-label="AI Brain: Intelligence, Computation and Scientific Discovery">
-
-                <defs>
-
-                    <marker id="arrow"
-                            markerWidth="8"
-                            markerHeight="8"
-                            refX="6"
-                            refY="3"
-                            orient="auto">
-
-                        <path d="M0,0 L6,3 L0,6 Z"
-                              fill="#f4c76b"/>
-
-                    </marker>
-
-                    <radialGradient id="brainGlow">
-
-                        <stop offset="0%"
-                              stop-color="#4285f4"
-                              stop-opacity="0.3"/>
-
-                        <stop offset="100%"
-                              stop-color="#4285f4"
-                              stop-opacity="0"/>
-
-                    </radialGradient>
-
-                </defs>
-
-                <!-- BRAIN BACKGROUND GLOW -->
-
-                <circle cx="180" cy="110" r="70"
-                        fill="url(#brainGlow)"/>
-
-                <!-- ROTATING DIGITAL ORBIT -->
-
-                <g class="orbit">
-
-                    <circle cx="180" cy="110" r="64"
-                            fill="none"
-                            stroke="#83c9ff"
-                            stroke-width="1"
-                            stroke-dasharray="4 8"
-                            opacity="0.65"/>
-
-                    <circle cx="180" cy="46" r="4"
-                            fill="#f4c76b"/>
-
-                    <circle cx="180" cy="174" r="4"
-                            fill="#83c9ff"/>
-
-                </g>
-
-                <!-- CIRCULAR FLOW ARROWS -->
-
-                <g fill="none"
-                   stroke="#f4c76b"
-                   stroke-width="1.8"
-                   marker-end="url(#arrow)">
-
-                    <path d="M210 30 Q290 40 305 95"/>
-
-                    <path d="M305 125 Q285 190 205 195"/>
-
-                    <path d="M145 195 Q55 165 65 100 Q70 45 145 30"/>
-
-                </g>
-
-                <!-- AI BRAIN LEFT HEMISPHERE -->
-
-                <path
-                d="M177 63
-                   C157 45 136 59 137 79
-                   C116 84 115 108 128 119
-                   C118 140 141 160 158 147
-                   C166 163 177 151 177 137 Z"
-                fill="#263d56"
-                stroke="#83c9ff"
-                stroke-width="2.5"/>
-
-                <!-- AI BRAIN RIGHT HEMISPHERE -->
-
-                <path
-                d="M183 63
-                   C203 45 224 59 223 79
-                   C244 84 245 108 232 119
-                   C242 140 219 160 202 147
-                   C194 163 183 151 183 137 Z"
-                fill="#263d56"
-                stroke="#83c9ff"
-                stroke-width="2.5"/>
-
-                <!-- NEURAL NETWORK CONNECTIONS -->
-
-                <g stroke="#83c9ff"
-                   stroke-width="1.7"
-                   fill="none">
-
-                    <path d="M137 79 L155 96 L143 124 L158 147"/>
-
-                    <path d="M128 119 L155 96 L177 110"/>
-
-                    <path d="M155 96 L158 65"/>
-
-                    <path d="M223 79 L205 96 L217 124 L202 147"/>
-
-                    <path d="M232 119 L205 96 L183 110"/>
-
-                    <path d="M205 96 L202 65"/>
-
-                </g>
-
-                <!-- NEURAL NETWORK NODES -->
-
-                <g class="brain-node"
-                   fill="#f4c76b">
-
-                    <circle cx="137" cy="79" r="4"/>
-                    <circle cx="155" cy="96" r="4"/>
-                    <circle cx="143" cy="124" r="4"/>
-                    <circle cx="158" cy="147" r="4"/>
-                    <circle cx="177" cy="110" r="4"/>
-                    <circle cx="158" cy="65" r="4"/>
-
-                    <circle cx="223" cy="79" r="4"/>
-                    <circle cx="205" cy="96" r="4"/>
-                    <circle cx="217" cy="124" r="4"/>
-                    <circle cx="202" cy="147" r="4"/>
-                    <circle cx="183" cy="110" r="4"/>
-                    <circle cx="202" cy="65" r="4"/>
-
-                </g>
-
-                <!-- CIRCULAR FLOW LABELS -->
-
-                <g fill="#ffffff"
-                   font-family="Segoe UI, Arial, sans-serif"
-                   font-weight="700"
-                   font-size="11"
-                   text-anchor="middle">
-
-                    <text x="180" y="18">
-                        INTELLIGENCE
-                    </text>
-
-                    <text x="295" y="113">
-                        COMPUTATION
-                    </text>
-
-                    <text x="180" y="215">
-                        SCIENTIFIC DISCOVERY
-                    </text>
-
-                </g>
-
-                <text x="180"
-                      y="181"
-                      fill="#f4c76b"
-                      font-size="10"
-                      font-weight="700"
-                      text-anchor="middle"
-                      letter-spacing="2">
-                    AI &amp; SCIENCE
-                </text>
-
-            </svg>
-
+        <div class="brand-subtitle">
+            RESEARCH · TECHNOLOGY · INNOVATION
         </div>
 
     </div>
-
-    <!-- RIGHT ALIGNED NAVIGATION -->
 
     <div class="nav-container">
 
@@ -999,11 +668,11 @@ footer p {
                 Future Goals
             </a>
 
-            <a href="#gallery">
+            <a href="index.html#gallery">
                 Gallery
             </a>
 
-            <a href="#contact">
+            <a href="contact.html">
                 Contact Us
             </a>
 
@@ -1015,52 +684,9 @@ footer p {
 
 <main>
 
-<!-- =====================================
-     ABOUT ME
-====================================== -->
+<!-- ABOUT ME SECTION -->
 
 <section class="hero" id="about-me">
-
-    <!-- LEFT SIDE PROFILE PHOTO -->
-
-    <div class="profile-container">
-
-        <img class="portrait"
-             src="profile.jpg"
-             alt="Gaurav Kumar"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
-
-        <div class="profile-placeholder">
-            Professional Profile Photograph
-        </div>
-
-        <div class="profile-name">
-            Gaurav Kumar
-        </div>
-
-        <div class="profile-role">
-            Research Associate, IIT Delhi
-            <br>
-            M.Tech, IIT Kanpur
-        </div>
-
-        <!-- CV DOWNLOAD BUTTON -->
-
-        <a class="button cv-button"
-           href="CV.pdf"
-           download="Gaurav_Kumar_CV.pdf">
-
-            <i class="fa-solid fa-file-pdf"></i>
-
-            My CV
-
-            <i class="fa-solid fa-download"></i>
-
-        </a>
-
-    </div>
-
-    <!-- RIGHT SIDE ABOUT ME -->
 
     <div class="hero-content">
 
@@ -1078,49 +704,15 @@ footer p {
         </p>
 
         <p class="introduction">
-
-            I am a researcher interested in Computer Science,
-            Artificial Intelligence, Machine Learning,
-            Statistical Modeling, and Computational Science.
-            Currently, I work as a Research Associate at IIT Delhi.
-
+            My research interests lie at the intersection
+            of Artificial Intelligence, Machine Learning,
+            Mathematics, Statistical Modeling and Scientific
+            Computing, with a focus on understanding complex
+            systems and developing computational solutions
+            to real-world problems.
         </p>
 
-        <p class="introduction">
-
-            I completed my schooling at Jawahar Navodaya
-            Vidyalaya, Muzaffarpur (2014), undergraduate studies
-            in Computer Science and Engineering from LNCT,
-            Bhopal, affiliated with RGPV (2018), and M.Tech
-            in Space Science and Engineering from IIT Kanpur
-            (2026).
-
-        </p>
-
-        <p class="introduction">
-
-            My research focuses on understanding complex systems,
-            discovering hidden patterns in data, and developing
-            intelligent computational solutions. My long-term
-            vision is to develop human-centered AI agents for
-            behavioral analysis, early stress identification,
-            and personalized psychological support.
-
-        </p>
-
-        <div class="research-philosophy">
-
-            <strong>
-
-                I believe AI should not merely automate human
-                work, but understand human challenges and
-                improve human life.
-
-            </strong>
-
-        </div>
-
-        <!-- RESEARCH TAGS -->
+        <!-- ADD MORE ABOUT ME TEXT HERE -->
 
         <div class="research-tags">
 
@@ -1141,7 +733,7 @@ footer p {
             </span>
 
             <span class="research-tag">
-                NLP
+                Natural Language Processing
             </span>
 
             <span class="research-tag">
@@ -1164,33 +756,237 @@ footer p {
                 Space Science
             </span>
 
-            <span class="research-tag">
-                Algorithms
-            </span>
-
         </div>
 
         <a class="button" href="research.html">
-
-            <i class="fa-solid fa-flask"></i>
             Explore My Research
-
         </a>
 
-        <a class="button button-light" href="#contact">
-
-            <i class="fa-solid fa-envelope"></i>
+        <a class="button button-light"
+           href="contact.html">
             Get in Touch
-
         </a>
+
+    </div>
+
+    <!-- PROFILE PHOTO AND AI BRAIN -->
+
+    <div class="hero-visual">
+
+        <img class="portrait"
+             src="profile.jpg"
+             alt="Gaurav Kumar"
+             onerror="this.style.display='none'">
+
+        <div class="ai-frame">
+
+            <div class="ai-title">
+                HOW AI PROCESSES INFORMATION
+            </div>
+
+            <div class="ai-subtitle">
+                Artificial Intelligence · Neural Networks
+            </div>
+
+            <svg class="ai-svg"
+                 viewBox="0 0 320 320"
+                 xmlns="http://www.w3.org/2000/svg"
+                 role="img"
+                 aria-label="Conceptual AI information processing diagram">
+
+                <defs>
+
+                    <marker id="arrow"
+                            markerWidth="7"
+                            markerHeight="7"
+                            refX="6"
+                            refY="3"
+                            orient="auto">
+
+                        <path d="M0,0 L6,3 L0,6 Z"
+                              fill="#7546a5"/>
+
+                    </marker>
+
+                </defs>
+
+                <!-- CIRCULAR INFORMATION FLOW -->
+
+                <path class="ai-orbit"
+                      d="M185 40 A123 123 0 0 1 252 87"
+                      marker-end="url(#arrow)"/>
+
+                <path class="ai-orbit"
+                      d="M280 122 A123 123 0 0 1 280 194"
+                      marker-end="url(#arrow)"/>
+
+                <path class="ai-orbit"
+                      d="M252 233 A123 123 0 0 1 185 280"
+                      marker-end="url(#arrow)"/>
+
+                <path class="ai-orbit"
+                      d="M135 280 A123 123 0 0 1 68 233"
+                      marker-end="url(#arrow)"/>
+
+                <path class="ai-orbit"
+                      d="M40 194 A123 123 0 0 1 40 122"
+                      marker-end="url(#arrow)"/>
+
+                <!-- LEFT BRAIN HEMISPHERE -->
+
+                <path class="brain-outline"
+                      d="M158 108
+                         C145 85 115 96 111 115
+                         C88 115 83 139 96 153
+                         C79 174 95 197 111 198
+                         C114 223 145 230 158 207
+                         Z"/>
+
+                <!-- RIGHT BRAIN HEMISPHERE -->
+
+                <path class="brain-outline"
+                      d="M162 108
+                         C175 85 205 96 209 115
+                         C232 115 237 139 224 153
+                         C241 174 225 197 209 198
+                         C206 223 175 230 162 207
+                         Z"/>
+
+                <!-- NEURAL CONNECTIONS -->
+
+                <g class="neural-line">
+
+                    <path d="M120 120 L143 145
+                             L112 168 L140 195"/>
+
+                    <path d="M120 120 L112 168
+                             L143 145 L140 195"/>
+
+                    <path d="M200 120 L177 145
+                             L208 168 L180 195"/>
+
+                    <path d="M200 120 L208 168
+                             L177 145 L180 195"/>
+
+                    <path d="M143 145 L177 145"/>
+
+                    <path d="M140 195 L180 195"/>
+
+                    <path d="M143 145 L180 195"/>
+
+                    <path d="M177 145 L140 195"/>
+
+                </g>
+
+                <!-- ANIMATED NEURAL NODES -->
+
+                <g>
+
+                    <circle class="neural-node"
+                            cx="120" cy="120" r="5"/>
+
+                    <circle class="neural-node"
+                            cx="143" cy="145" r="5"
+                            style="animation-delay:0.3s"/>
+
+                    <circle class="neural-node"
+                            cx="112" cy="168" r="5"
+                            style="animation-delay:0.6s"/>
+
+                    <circle class="neural-node"
+                            cx="140" cy="195" r="5"
+                            style="animation-delay:0.9s"/>
+
+                    <circle class="neural-node"
+                            cx="200" cy="120" r="5"/>
+
+                    <circle class="neural-node"
+                            cx="177" cy="145" r="5"
+                            style="animation-delay:0.3s"/>
+
+                    <circle class="neural-node"
+                            cx="208" cy="168" r="5"
+                            style="animation-delay:0.6s"/>
+
+                    <circle class="neural-node"
+                            cx="180" cy="195" r="5"
+                            style="animation-delay:0.9s"/>
+
+                </g>
+
+                <!-- AI PROCESSING STAGES -->
+
+                <circle class="ai-step"
+                        cx="160" cy="32" r="30"/>
+
+                <text class="ai-label"
+                      x="160" y="26">01</text>
+
+                <text class="ai-label"
+                      x="160" y="40">Input</text>
+
+                <circle class="ai-step"
+                        cx="270" cy="96" r="30"/>
+
+                <text class="ai-label"
+                      x="270" y="90">02</text>
+
+                <text class="ai-label"
+                      x="270" y="104">Encode</text>
+
+                <circle class="ai-step"
+                        cx="270" cy="224" r="30"/>
+
+                <text class="ai-label"
+                      x="270" y="218">03</text>
+
+                <text class="ai-label"
+                      x="270" y="232">Patterns</text>
+
+                <circle class="ai-step"
+                        cx="160" cy="288" r="30"/>
+
+                <text class="ai-label"
+                      x="160" y="282">04</text>
+
+                <text class="ai-label"
+                      x="160" y="296">Inference</text>
+
+                <circle class="ai-step"
+                        cx="50" cy="224" r="30"/>
+
+                <text class="ai-label"
+                      x="50" y="218">05</text>
+
+                <text class="ai-label"
+                      x="50" y="232">Predict</text>
+
+                <circle class="ai-step"
+                        cx="50" cy="96" r="30"/>
+
+                <text class="ai-label"
+                      x="50" y="90">06</text>
+
+                <text class="ai-label"
+                      x="50" y="104">Output</text>
+
+            </svg>
+
+            <div class="ai-caption">
+                Input → Encoding → Pattern Recognition
+                → Inference → Prediction → Output
+                <br><br>
+                A conceptual visualization of computational
+                inference, not human consciousness.
+            </div>
+
+        </div>
 
     </div>
 
 </section>
 
-<!-- =====================================
-     EXPLORE MY PORTFOLIO
-====================================== -->
+<!-- EXPLORE MY PORTFOLIO -->
 
 <section id="explore">
 
@@ -1202,11 +998,11 @@ footer p {
 
             <a class="card-link" href="research.html">
 
-                <i class="fa-solid fa-microscope card-icon"></i>
-
                 <div class="card-number">01</div>
 
-                <h3>Research Interests &amp; Publications</h3>
+                <h3>
+                    Research Interests &amp; Publications
+                </h3>
 
                 <p>
                     Research interests, academic thesis,
@@ -1221,8 +1017,6 @@ footer p {
         <article class="card">
 
             <a class="card-link" href="expertise.html">
-
-                <i class="fa-solid fa-brain card-icon"></i>
 
                 <div class="card-number">02</div>
 
@@ -1242,8 +1036,6 @@ footer p {
 
             <a class="card-link" href="projects.html">
 
-                <i class="fa-solid fa-code card-icon"></i>
-
                 <div class="card-number">03</div>
 
                 <h3>Projects</h3>
@@ -1261,8 +1053,6 @@ footer p {
 
             <a class="card-link" href="experience.html">
 
-                <i class="fa-solid fa-briefcase card-icon"></i>
-
                 <div class="card-number">04</div>
 
                 <h3>Professional Experience</h3>
@@ -1279,8 +1069,6 @@ footer p {
         <article class="card">
 
             <a class="card-link" href="goals.html">
-
-                <i class="fa-solid fa-bullseye card-icon"></i>
 
                 <div class="card-number">05</div>
 
@@ -1300,8 +1088,6 @@ footer p {
 
             <a class="card-link" href="#gallery">
 
-                <i class="fa-solid fa-images card-icon"></i>
-
                 <div class="card-number">06</div>
 
                 <h3>Gallery</h3>
@@ -1317,17 +1103,15 @@ footer p {
 
         <article class="card">
 
-            <a class="card-link" href="#contact">
-
-                <i class="fa-solid fa-address-card card-icon"></i>
+            <a class="card-link" href="contact.html">
 
                 <div class="card-number">07</div>
 
                 <h3>Contact Us</h3>
 
                 <p>
-                    Contact information, email addresses,
-                    research profiles and social media.
+                    Contact address, personal and professional
+                    email addresses and social media profiles.
                 </p>
 
             </a>
@@ -1338,9 +1122,7 @@ footer p {
 
 </section>
 
-<!-- =====================================
-     GALLERY SECTION
-====================================== -->
+<!-- GALLERY SECTION -->
 
 <section id="gallery">
 
@@ -1437,198 +1219,32 @@ footer p {
 
 </section>
 
-<!-- =====================================
-     CONTACT US
-====================================== -->
+<!-- CONTACT US SECTION -->
 
-<section class="contact-preview" id="contact">
+<section class="contact-preview">
 
     <h2>Contact Us</h2>
 
-    <div class="contact-information">
-
-        <!-- ADDRESS -->
-
-        <div class="contact-address">
-
-            <h3>
-
-                <i class="fa-solid fa-location-dot"></i>
-                Contact Address
-
-            </h3>
-
-            <p><strong>Gaurav Kumar</strong></p>
-
-            <p>Research Associate</p>
-
-            <p>Indian Institute of Technology Delhi</p>
-
-            <p>Department / Office Address</p>
-
-            <p>New Delhi, India - 110016</p>
-
-        </div>
-
-        <!-- EMAIL AND MOBILE NUMBER -->
-
-        <div class="contact-details">
-
-            <h3>Contact Information</h3>
-
-            <p>
-
-                <i class="fa-solid fa-envelope"></i>
-
-                <strong>Professional Email:</strong>
-
-                <a href="mailto:professional@example.com">
-                    professional@example.com
-                </a>
-
-            </p>
-
-            <p>
-
-                <i class="fa-solid fa-envelope"></i>
-
-                <strong>Personal Email:</strong>
-
-                <a href="mailto:personal@example.com">
-                    personal@example.com
-                </a>
-
-            </p>
-
-            <p>
-
-                <i class="fa-solid fa-phone"></i>
-
-                <strong>Mobile Number:</strong>
-
-                <span>+91 XXXXXXXXXX</span>
-
-            </p>
-
-        </div>
-
-    </div>
-
-    <!-- SOCIAL MEDIA LINKS -->
-
-    <div class="social-section">
-
-        <h3>Connect With Me</h3>
-
-        <div class="social-links">
-
-            <!-- LINKEDIN -->
-
-            <a class="social-link linkedin"
-               href="https://www.linkedin.com/"
-               target="_blank"
-               rel="noopener noreferrer">
-
-                <i class="fa-brands fa-linkedin"></i>
-
-                LinkedIn
-
-            </a>
-
-            <!-- INSTAGRAM -->
-
-            <a class="social-link instagram"
-               href="https://www.instagram.com/"
-               target="_blank"
-               rel="noopener noreferrer">
-
-                <i class="fa-brands fa-instagram"></i>
-
-                Instagram
-
-            </a>
-
-            <!-- FACEBOOK -->
-
-            <a class="social-link facebook"
-               href="https://www.facebook.com/"
-               target="_blank"
-               rel="noopener noreferrer">
-
-                <i class="fa-brands fa-facebook"></i>
-
-                Facebook
-
-            </a>
-
-            <!-- GOOGLE SCHOLAR -->
-
-            <a class="social-link scholar"
-               href="https://scholar.google.com/"
-               target="_blank"
-               rel="noopener noreferrer">
-
-                <i class="fa-solid fa-graduation-cap"></i>
-
-                Google Scholar
-
-            </a>
-
-            <!-- GITHUB -->
-
-            <a class="social-link github"
-               href="https://github.com/"
-               target="_blank"
-               rel="noopener noreferrer">
-
-                <i class="fa-brands fa-github"></i>
-
-                GitHub
-
-            </a>
-
-            <!-- YOUTUBE -->
-
-            <a class="social-link youtube"
-               href="https://www.youtube.com/"
-               target="_blank"
-               rel="noopener noreferrer">
-
-                <i class="fa-brands fa-youtube"></i>
-
-                YouTube
-
-            </a>
-
-            <!-- RESEARCHGATE -->
-
-            <a class="social-link researchgate"
-               href="https://www.researchgate.net/"
-               target="_blank"
-               rel="noopener noreferrer">
-
-                <i class="fa-brands fa-researchgate"></i>
-
-                ResearchGate
-
-            </a>
-
-        </div>
-
-    </div>
+    <p>
+        Interested in research collaboration, academic
+        discussions, scientific projects or professional
+        opportunities? Feel free to get in touch.
+    </p>
+
+    <a class="button" href="contact.html">
+        Contact Information &amp; Social Media
+    </a>
 
 </section>
 
 </main>
 
-<!-- =====================================
-     FOOTER
-====================================== -->
+<!-- FOOTER -->
 
 <footer>
 
     <div class="footer-brand">
-        The Computational Mind
+        Gaurav Research Lab
     </div>
 
     <p>
@@ -1636,30 +1252,42 @@ footer p {
     </p>
 
     <p>
-        Intelligence · Computation · Scientific Discovery
+        Research · Technology · Innovation
     </p>
 
     <div class="footer-links">
 
-        <a href="index.html">Home</a>
+        <a href="index.html">
+            Home
+        </a>
 
         <a href="research.html">
             Research Interests &amp; Publications
         </a>
 
-        <a href="expertise.html">Subject Expertise</a>
+        <a href="expertise.html">
+            Subject Expertise
+        </a>
 
-        <a href="projects.html">Projects</a>
+        <a href="projects.html">
+            Projects
+        </a>
 
         <a href="experience.html">
             Professional Experience
         </a>
 
-        <a href="goals.html">Future Goals</a>
+        <a href="goals.html">
+            Future Goals
+        </a>
 
-        <a href="#gallery">Gallery</a>
+        <a href="index.html#gallery">
+            Gallery
+        </a>
 
-        <a href="#contact">Contact Us</a>
+        <a href="contact.html">
+            Contact Us
+        </a>
 
     </div>
 
