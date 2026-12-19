@@ -39,10 +39,7 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
-/* =========================================
-   STICKY NAVIGATION BAR (EXACT MATCH)
-========================================= */
-
+/* STICKY NAVIGATION BAR */
 .nav-container {
     position: sticky;
     top: 0;
@@ -92,10 +89,7 @@ nav a.active {
     box-shadow: inset 0 -4px #b88624;
 }
 
-/* =========================================
-   COMMON HEADER DESIGN (EXACT MATCH)
-========================================= */
-
+/* COMMON HEADER */
 header {
     background: linear-gradient(110deg, #102040, #152A55, #1A346A);
     color: white;
@@ -170,10 +164,7 @@ header {
     50% { opacity: 1; }
 }
 
-/* =========================================
-   MAIN CONTENT & PAGE COMPONENTS
-========================================= */
-
+/* MAIN CONTENT */
 main {
     max-width: 1450px;
     margin: auto;
@@ -202,7 +193,6 @@ section {
     padding: 4px 15px;
     font-size: 15px;
     font-weight: 800;
-    letter-spacing: 0.5px;
 }
 
 h1 {
@@ -272,7 +262,7 @@ h3 {
 }
 
 .card ul li {
-    margin-bottom: 6px;
+    margin-bottom: 8px;
 }
 
 .card-meta {
@@ -321,6 +311,47 @@ h3 {
 }
 
 .chip:hover {
+    background: #334155;
+    color: white;
+}
+
+/* RESOURCE / URL / UPLOADED FILE BUTTONS */
+.resource-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px dashed #849bb3;
+}
+
+.res-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #1e293b;
+    color: #f4c76b;
+    border: 1px solid #b88624;
+    padding: 6px 13px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.res-btn:hover {
+    background: #f4c76b;
+    color: #1e293b;
+    transform: translateY(-2px);
+}
+
+.res-btn-light {
+    background: #eef4f9;
+    color: #1e293b;
+    border: 1px solid #64748b;
+}
+
+.res-btn-light:hover {
     background: #334155;
     color: white;
 }
@@ -409,10 +440,7 @@ th {
     font-weight: 750;
 }
 
-/* =========================================
-   COMMON FOOTER (EXACT MATCH)
-========================================= */
-
+/* COMMON FOOTER */
 footer {
     background: #1e293b;
     color: white;
@@ -451,47 +479,21 @@ footer p {
     text-decoration: underline;
 }
 
-/* =========================================
-   MOBILE RESPONSIVE & ACCESSIBILITY
-========================================= */
-
+/* MOBILE RESPONSIVE */
 @media (max-width: 800px) {
-    html {
-        scroll-padding-top: 75px;
-    }
-
+    html { scroll-padding-top: 75px; }
     .brand-container {
         flex-direction: column;
         text-align: center;
         gap: 5px;
         padding: 20px 15px;
     }
-
-    .ai-visual {
-        width: 400px;
-        max-width: 100%;
-    }
-
-    nav {
-        padding: 8px 10px;
-    }
-
-    nav a:first-child {
-        margin-left: 0;
-    }
-
-    nav a {
-        font-size: 13px;
-        padding: 8px 10px;
-    }
-
-    main {
-        padding: 25px 18px 45px;
-    }
-
-    h2 {
-        font-size: 25px;
-    }
+    .ai-visual { width: 400px; max-width: 100%; }
+    nav { padding: 8px 10px; }
+    nav a:first-child { margin-left: 0; }
+    nav a { font-size: 13px; padding: 8px 10px; }
+    main { padding: 25px 18px 45px; }
+    h2 { font-size: 25px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -503,9 +505,7 @@ footer p {
 }
 
 @media print {
-    .nav-container, header, footer, .no-print {
-        display: none !important;
-    }
+    .nav-container, header, footer, .no-print { display: none !important; }
     body { background: white !important; }
     .card, .page-intro, .timeline-item {
         box-shadow: none !important;
