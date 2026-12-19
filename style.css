@@ -39,7 +39,10 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
-/* STICKY NAVIGATION BAR */
+/* =========================================
+   STICKY NAVIGATION BAR (EXACT MATCH)
+========================================= */
+
 .nav-container {
     position: sticky;
     top: 0;
@@ -89,7 +92,10 @@ nav a.active {
     box-shadow: inset 0 -4px #b88624;
 }
 
-/* COMMON HEADER */
+/* =========================================
+   COMMON HEADER DESIGN (EXACT MATCH)
+========================================= */
+
 header {
     background: linear-gradient(110deg, #102040, #152A55, #1A346A);
     color: white;
@@ -100,20 +106,22 @@ header {
 .brand-container {
     max-width: 1600px;
     margin: auto;
-    padding: 22px 4%;
+    padding: 15px 4%;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 25px;
-    flex-wrap: wrap;
+}
+
+.brand-content {
+    flex: 1;
 }
 
 .brand {
-    font-size: clamp(28px, 3.6vw, 44px);
+    font-size: clamp(30px, 4vw, 48px);
     font-weight: 850;
     letter-spacing: -0.8px;
     color: white;
-    display: inline-block;
 }
 
 .brand-subtitle {
@@ -121,23 +129,51 @@ header {
     font-weight: 650;
     letter-spacing: 2px;
     color: #f4c76b;
-    margin-top: 4px;
+    margin-top: 5px;
 }
 
-.page-badge {
-    background: #334155;
-    color: #f4c76b;
-    border: 2px solid #b88624;
-    border-radius: 10px;
-    padding: 10px 20px;
-    font-size: 15px;
-    font-weight: 750;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
+/* ANIMATED AI BRAIN */
+.ai-visual {
+    width: 550px;
+    max-width: 100%;
+    flex-shrink: 0;
 }
 
-/* MAIN CONTENT */
+.ai-visual svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.ai-visual svg text {
+    font-size: 13px;
+    font-weight: 800;
+    fill: #ffffff;
+}
+
+.orbit {
+    transform-origin: 180px 110px;
+    animation: rotateOrbit 25s linear infinite;
+}
+
+.brain-node {
+    animation: nodePulse 2.5s ease-in-out infinite;
+}
+
+@keyframes rotateOrbit {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes nodePulse {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
+}
+
+/* =========================================
+   MAIN CONTENT & PAGE COMPONENTS
+========================================= */
+
 main {
     max-width: 1450px;
     margin: auto;
@@ -178,7 +214,7 @@ h1 {
 }
 
 h2 {
-    font-size: 28px;
+    font-size: 30px;
     font-weight: 800;
     color: #1e293b;
     border-left: 5px solid #b88624;
@@ -187,14 +223,13 @@ h2 {
 }
 
 h3 {
-    font-size: 20px;
+    font-size: 21px;
     font-weight: 750;
-    line-height: 1.35;
+    line-height: 1.4;
     color: #172b40;
     margin: 6px 0 10px;
 }
 
-/* GRIDS & CARDS */
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
@@ -267,7 +302,6 @@ h3 {
     color: #334155;
 }
 
-/* TAG PILLS */
 .chip-list {
     display: flex;
     flex-wrap: wrap;
@@ -291,7 +325,6 @@ h3 {
     color: white;
 }
 
-/* HIGHLIGHT BANNER */
 .highlight-box {
     background: #334155;
     color: white;
@@ -302,7 +335,6 @@ h3 {
     font-size: 15px;
 }
 
-/* TIMELINE */
 .timeline {
     display: flex;
     flex-direction: column;
@@ -318,7 +350,6 @@ h3 {
     box-shadow: 0 6px 18px #1e293b25;
 }
 
-/* BUTTONS */
 .button {
     display: inline-flex;
     align-items: center;
@@ -353,7 +384,6 @@ h3 {
     color: #f4c76b;
 }
 
-/* TABLE (FOR CV / EDUCATION) */
 .table-wrap {
     overflow-x: auto;
     border-radius: 12px;
@@ -379,7 +409,10 @@ th {
     font-weight: 750;
 }
 
-/* FOOTER */
+/* =========================================
+   COMMON FOOTER (EXACT MATCH)
+========================================= */
+
 footer {
     background: #1e293b;
     color: white;
@@ -418,13 +451,25 @@ footer p {
     text-decoration: underline;
 }
 
-/* MOBILE RESPONSIVE */
+/* =========================================
+   MOBILE RESPONSIVE & ACCESSIBILITY
+========================================= */
+
 @media (max-width: 800px) {
+    html {
+        scroll-padding-top: 75px;
+    }
+
     .brand-container {
         flex-direction: column;
         text-align: center;
-        gap: 12px;
-        padding: 18px 15px;
+        gap: 5px;
+        padding: 20px 15px;
+    }
+
+    .ai-visual {
+        width: 400px;
+        max-width: 100%;
     }
 
     nav {
@@ -441,22 +486,27 @@ footer p {
     }
 
     main {
-        padding: 24px 16px 45px;
+        padding: 25px 18px 45px;
     }
 
     h2 {
-        font-size: 24px;
+        font-size: 25px;
     }
 }
 
-/* PRINT STYLES FOR CV PAGE */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
 @media print {
     .nav-container, header, footer, .no-print {
         display: none !important;
     }
-    body {
-        background: white !important;
-    }
+    body { background: white !important; }
     .card, .page-intro, .timeline-item {
         box-shadow: none !important;
         background: white !important;
